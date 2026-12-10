@@ -10,7 +10,7 @@
 
 [← Back to all models](../../README.md)
 
-**⭐ Dedicated list: [codesstar/made-with-nano-banana-3](https://github.com/codesstar/made-with-nano-banana-3)**
+**⭐ Dedicated list: [codesstar/awesome-nano-banana-3](https://github.com/codesstar/awesome-nano-banana-3)**
 
 [🧰 Web & Tools](#web) 5 · [🖼️ Images & Design](#image) 21 · [📺 Video-only Demos](#video) 34
 
