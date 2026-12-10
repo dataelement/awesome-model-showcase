@@ -1,0 +1,1271 @@
+[
+ {
+  "id": 1,
+  "category": "web",
+  "title": "Live2D rig with 47 parts from one character sheet",
+  "title_zh": "一张立绘拆出 47 个部件的 Live2D 模型",
+  "description": "Nano Banana 3 decomposes a single character sheet into a 47-part rig (pixel-aligned bangs, 7-layer eyes, 5-layer AIUEO mouth, clothing and hair layers), animated by a zero-SDK WebGL2 Live2D runtime in the browser.",
+  "description_zh": "用 Nano Banana 3 把一张角色立绘拆成 47 个部件：对齐到像素的刘海、7 层眼睛、5 层 AIUEO 口型，外加衣服和头发分层，再用不依赖 SDK 的 WebGL2 Live2D 在浏览器里驱动起来",
+  "author": "misakagogogo",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev",
+  "extra_links": [],
+  "post": "https://x.com/misakagogogo/status/2130546112713179347",
+  "likes": 4134,
+  "preview": "assets/gifs/nano-banana-3/001.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130544875762569216/vid/avc1/1440x900/pc8u-ftHVmNwllJI.mp4",
+    "duration_s": 34.9
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 2,
+  "category": "video",
+  "title": "Sprite animation frames plus a matching audio spectrogram in one image",
+  "title_zh": "一张图同时生成精灵动画帧和配套音效频谱图",
+  "description": "One large prompt makes Nano Banana 3 output a sheet of animated sprite frames together with a time-aligned audio spectrogram, which is then converted back into sound.",
+  "description_zh": "用一条长提示词让 Nano Banana 3 一次输出一组精灵动画帧，外加和动作时间对齐的音频频谱图，再把频谱图还原成声音",
+  "author": "fofrAI",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/fofrAI/status/2130742061485711704",
+  "likes": 2175,
+  "preview": "assets/gifs/nano-banana-3/002.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130740507118592000/vid/avc1/1440x1080/QdnPnWFqbCKDtJdF.mp4",
+    "duration_s": 7.2
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2130740685590405121/vid/avc1/1440x1080/tIFBO-pflgjXD2QT.mp4",
+    "duration_s": 7.2
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 3,
+  "category": "video",
+  "title": "Live2D battle-menu game prototype built in a day",
+  "title_zh": "一天做出的 Live2D 角色回合制游戏原型",
+  "description": "A game scene with a Live2D-style bunny-girl character and a turn-based command menu, built in one day with Nano Banana 3 for the art and Antigravity for the code; the author says it previously took a year by hand.",
+  "description_zh": "一个带 Live2D 风格兔女郎角色和回合制指令菜单的游戏画面，美术用 Nano Banana 3、代码用 Antigravity，一天做完；作者说以前手工做花了一年",
+  "author": "auryh_official",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/auryh_official/status/2130730081945608596",
+  "likes": 1611,
+  "preview": "assets/gifs/nano-banana-3/003.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130729184548810752/vid/avc1/1280x720/HLoqYtJ5YCTXWMq7.mp4?tag=14",
+    "duration_s": 15.4
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 4,
+  "category": "video",
+  "title": "One-click parallax material on a single-face plane in Blender",
+  "title_zh": "Blender 里单面平面上的一键视差材质",
+  "description": "Nano Banana 3 generates the texture and depth data for a parallax material in Blender, so a flat plane with one face renders with convincing relief.",
+  "description_zh": "在 Blender 里用 Nano Banana 3 生成贴图和深度信息做视差材质，只有一个面的平面也能渲染出立体的浮雕效果",
+  "author": "Atomic0111",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Atomic0111/status/2130749410581868805",
+  "likes": 1279,
+  "preview": "assets/gifs/nano-banana-3/004.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130747730565976064/vid/avc1/1920x1080/cJK2Dm3yBA9wV6AI.mp4",
+    "duration_s": 26.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 5,
+  "category": "video",
+  "title": "Manga panels turned into an anime clip with HappyWan",
+  "title_zh": "把漫画分镜变成动画片段",
+  "description": "Black-and-white manga panels drawn with Nano Banana 3 are used as references for Higgsfield HappyWan, which animates them into a colored anime sequence.",
+  "description_zh": "先用 Nano Banana 3 画黑白漫画分镜，再交给 Higgsfield 上的 HappyWan 作参考，生成上色的动画片段",
+  "author": "mika_box",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/mika_box/status/2130755324026261853",
+  "likes": 738,
+  "preview": "assets/gifs/nano-banana-3/005.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130754197163257856/vid/avc1/720x764/hnCAAWqqTB0ol3QY.mp4?tag=14",
+    "duration_s": 63.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 6,
+  "category": "video",
+  "title": "Procedural fences and grass rendered with splats",
+  "title_zh": "用高斯泼溅渲染程序化的栅栏和草地",
+  "description": "A procedural landscape of fences, rocks and grass rendered with Gaussian splats, using Nano Banana 3 for the visual assets.",
+  "description_zh": "用 Nano Banana 3 生成视觉素材，配合高斯泼溅（splats）渲染程序化生成的栅栏、石块和草地场景",
+  "author": "JungleSilicon",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/JungleSilicon/status/2130768172563488923",
+  "likes": 552,
+  "preview": "assets/gifs/nano-banana-3/006.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130768051490713600/vid/avc1/1326x810/BRDeedkIY7zUvOhZ.mp4",
+    "duration_s": 51.3
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 7,
+  "category": "video",
+  "title": "Manga-to-anime shots with Nano Banana 3 and HappyWan",
+  "title_zh": "Nano Banana 3 加 HappyWan 做的漫画转动画短片",
+  "description": "Manga-style panels made in Nano Banana 3 are animated by Higgsfield HappyWan into anime shots, shown side by side with the source panels.",
+  "description_zh": "用 Nano Banana 3 出漫画分镜，再用 Higgsfield HappyWan 生成对应的动画镜头，视频里把原分镜和成片并排对照",
+  "author": "hanamirender",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/hanamirender/status/2130751173678297237",
+  "likes": 342,
+  "preview": "assets/gifs/nano-banana-3/007.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130750613025607680/vid/avc1/720x764/QTi-clQx8NMSIHcg.mp4?tag=14",
+    "duration_s": 30.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 8,
+  "category": "video",
+  "title": "Browser Photoshop clone vibe-coded with Gemini Neon",
+  "title_zh": "用 Gemini Neon 一小时写出的网页版 Photoshop",
+  "description": "A browser image editor built in under an hour with Gemini Neon and powered by Nano Banana 3, with core editing tools plus real-time 3D relighting, drag-to-move objects and product render generation.",
+  "description_zh": "用 Gemini Neon 不到一小时写出的网页版图片编辑器，底层调用 Nano Banana 3，除了常规编辑功能，还能实时 3D 重新打光、拖动画面里的任意物体、一键生成产品渲染图",
+  "author": "venturetwins",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/venturetwins/status/2130719590649139292",
+  "likes": 340,
+  "preview": "assets/gifs/nano-banana-3/008.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130718349839761408/vid/avc1/1920x1080/dOzMLWAtZ0cfqhRh.mp4",
+    "duration_s": 80.1
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 9,
+  "category": "video",
+  "title": "Talking Live2D model from one illustration, 33 to 60 layers",
+  "title_zh": "一张立绘做成会说话的 Live2D，图层从 33 涨到 60",
+  "description": "Nano Banana 3 first analyzes the illustration (clay render, depth, normals, metalness, part segmentation), then splits each part once, raising the same image from 33 to 60 layers without a local GPU.",
+  "description_zh": "先让 Nano Banana 3 读懂整张画（泥塑、深度、法线、金属度、部件拆分），再对每个部件只拆一次；同一张图从 33 层拆到 60 层，做成会动会说话的 Live2D，不用本地显卡",
+  "author": "pengx17",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pengx17/status/2130716495596626313",
+  "likes": 307,
+  "preview": "assets/gifs/nano-banana-3/009.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130716380446302208/vid/avc1/720x960/umN-413eJQNjuwDl.mp4",
+    "duration_s": 20.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 10,
+  "category": "image",
+  "title": "Nano Banana 3 vs GPT Image 2.6 on the same prompt",
+  "title_zh": "Nano Banana 3 和 GPT Image 2.6 同题对比",
+  "description": "An early Nano Banana 3 output from Arena (tested as gemini-nano-banana-2.1) placed next to GPT Image 2.6 on the same prompt, with GPT's result showing more noise.",
+  "description_zh": "在 Arena 里以 gemini-nano-banana-2.1 代号测试时拿到的 Nano Banana 3 出图，和 GPT Image 2.6 同题并排对比，GPT 的画面噪点更明显",
+  "author": "TimJayas",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/TimJayas/status/2130201941829689541",
+  "likes": 300,
+  "preview": "assets/gifs/nano-banana-3/010.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 11,
+  "category": "video",
+  "title": "Segmentation, metric depth and normals from one model",
+  "title_zh": "一个模型做分割、米制深度和法线",
+  "description": "A demo of Nano Banana 3 used as a vision model: high-quality object masks, depth estimated in meters, surface normals and text-driven photo edits.",
+  "description_zh": "把 Nano Banana 3 当视觉模型用的演示：高质量物体蒙版、以米为单位的深度估计、表面法线，以及用文字修图",
+  "author": "skalskip92",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/skalskip92/status/2130791771118436749",
+  "likes": 243,
+  "preview": "assets/gifs/nano-banana-3/011.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130791433585967104/vid/avc1/1920x1920/ZQYAri2ctDfFTP4-.mp4",
+    "duration_s": 73.1
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 12,
+  "category": "video",
+  "title": "Layer decomposition of a blueprint-style poster",
+  "title_zh": "把蓝图风海报拆成可编辑图层",
+  "description": "A screen recording of Nano Banana 3's layering feature splitting an \"Edge City\" blueprint poster into separate editable layers.",
+  "description_zh": "录屏演示 Nano Banana 3 的图层功能，把一张「Edge City」蓝图风海报拆成多个可单独编辑的图层",
+  "author": "timourxyz",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/timourxyz/status/2130454151784247762",
+  "likes": 216,
+  "preview": "assets/gifs/nano-banana-3/012.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130454007386910720/vid/avc1/1600x1000/DbznJr6n5UvhPx6h.mp4",
+    "duration_s": 18.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 13,
+  "category": "image",
+  "title": "Nano Banana 3 vs GPT Image 2.6: realistic selfie portrait",
+  "title_zh": "Nano Banana 3 和 GPT Image 2.6 写实自拍人像同题对比",
+  "description": "The same prompt for a casual selfie-style portrait of a curly-haired woman, rendered by Nano Banana 3 and GPT Image 2.6 side by side.",
+  "description_zh": "同一条提示词分别用 Nano Banana 3 和 GPT Image 2.6 生成卷发女生的生活感自拍人像，两张对照",
+  "author": "jasonugc",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/jasonugc/status/2130454584988737640",
+  "likes": 214,
+  "preview": "assets/gifs/nano-banana-3/013.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 14,
+  "category": "video",
+  "title": "Horizontal-scroll sushi website with depth-based lighting",
+  "title_zh": "横向滚动、光影随深度变化的寿司网站",
+  "description": "Gemini Neon builds a horizontally scrolling sushi site inspired by the nano-banana-parallax skill; Nano Banana 3 depth maps let the overhead light shift as each plate glides past.",
+  "description_zh": "让 Gemini Neon 参考 nano-banana-parallax 技能做了一个横向滚动的寿司网站，借助 Nano Banana 3 生成的深度图，盘子滑过时顶光会跟着变化",
+  "author": "genevieve__h",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/genevieve__h/status/2130739030157615348",
+  "likes": 197,
+  "preview": "assets/gifs/nano-banana-3/014.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130738675507953664/vid/avc1/1920x1080/I7hiRf_tBy4AlhCr.mp4",
+    "duration_s": 14.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 15,
+  "category": "video",
+  "title": "Multi-shot video with consistent world from Nano Banana 3 frames",
+  "title_zh": "用 Nano Banana 3 关键帧做的多镜头连贯短片",
+  "description": "Frames built in Nano Banana 3 are used as references for HappyWan on Higgsfield, producing up to 45 seconds of motion with sound where every shot stays in the same world.",
+  "description_zh": "先用 Nano Banana 3 做好各镜头画面，再作为参考图交给 Higgsfield 上的 HappyWan，生成最长 45 秒带声音的多镜头视频，各镜头风格统一",
+  "author": "nrqa__",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/nrqa__/status/2130764487229837453",
+  "likes": 195,
+  "preview": "assets/gifs/nano-banana-3/015.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130764148686684160/vid/avc1/1920x1080/JrQC-cglJVaSp1cT.mp4",
+    "duration_s": 68.1
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 16,
+  "category": "web",
+  "title": "Photo to 3D in the browser",
+  "title_zh": "浏览器里把照片变成 3D",
+  "description": "Upload any image and a depth model running on your own GPU builds a depth map in seconds, turning the photo into a 3D scene; showcased with Nano Banana 3 images.",
+  "description_zh": "上传任意图片，深度模型在本机显卡上几秒算出深度图，把照片变成可转动的 3D 场景；演示用的是 Nano Banana 3 生成的图",
+  "author": "AmirMushich",
+  "url": "https://amirmushich.com/lab/photo-to-3d/",
+  "extra_links": [],
+  "post": "https://x.com/AmirMushich/status/2130771246828921015",
+  "likes": 143,
+  "preview": "assets/gifs/nano-banana-3/016.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130769424558739456/vid/avc1/1504x1324/bv3MOLi0XFFbhhM5.mp4",
+    "duration_s": 17.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 17,
+  "category": "image",
+  "title": "Realism test: close-up portrait of an older man",
+  "title_zh": "写实测试：中年男性特写人像",
+  "description": "A photorealistic portrait of a grey-haired man generated by Nano Banana 3, shown to check skin texture and fine detail.",
+  "description_zh": "用 Nano Banana 3 生成的灰发男性写实肖像，用来看皮肤质感和细节表现",
+  "author": "fayequepeerzade",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/fayequepeerzade/status/2130141396288074048",
+  "likes": 134,
+  "preview": "assets/gifs/nano-banana-3/017.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 18,
+  "category": "video",
+  "title": "Rigged Chinese shadow-puppet figure",
+  "title_zh": "绑定骨骼的皮影戏人物",
+  "description": "A Chinese shadow puppet (piying) character generated with Nano Banana 3 and rigged into an animated Live2D-style figure using Antigravity.",
+  "description_zh": "用 Nano Banana 3 生成皮影戏角色，再在 Antigravity 里做成可动的 Live2D 式绑定动画",
+  "author": "eliza_huang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/eliza_huang/status/2130831040499642559",
+  "likes": 125,
+  "preview": "assets/gifs/nano-banana-3/018.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130830933582569472/vid/avc1/1920x1080/siZNsuiPw8eQjmzM.mp4",
+    "duration_s": 5.4
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 19,
+  "category": "video",
+  "title": "Cinematic game scene iterated by Gemini 4 Neon against NB3 targets",
+  "title_zh": "Gemini 4 Neon 对照 NB3 目标图反复迭代的电影感游戏场景",
+  "description": "Nano Banana 3 generates target images and Gemini 4 Neon keeps iterating the code until the real-time scene matches them, ending in a dark sci-fi scene with a floating monolith.",
+  "description_zh": "用 Nano Banana 3 出目标画面，让 Gemini 4 Neon 写代码并对照目标图反复迭代，最后做出一个悬浮巨石的暗黑科幻实时场景",
+  "author": "thtbee_",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/thtbee_/status/2130746289814139134",
+  "likes": 123,
+  "preview": "assets/gifs/nano-banana-3/019.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130744689833967616/vid/avc1/1920x1080/909dZUuSjUPCFBfN.mp4",
+    "duration_s": 58.6
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 20,
+  "category": "video",
+  "title": "Claude skill that turns Nano Banana 3 visuals into websites",
+  "title_zh": "把 Nano Banana 3 视觉稿变成网站的 Claude 技能",
+  "description": "An open-source skill that teaches Claude to build working websites from visuals generated by Nano Banana 3, with a demo site made this way.",
+  "description_zh": "开源的 Claude 技能：Nano Banana 3 负责出视觉，Claude 按技能把它们做成能用的网站，附一个用这套流程做出的演示站",
+  "author": "lucass0x",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/lucass0x/status/2130782929773264951",
+  "likes": 116,
+  "preview": "assets/gifs/nano-banana-3/020.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130782681419874304/vid/avc1/1678x996/HhDEH2iPj4ooloxn.mp4",
+    "duration_s": 20.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 21,
+  "category": "video",
+  "title": "Layer splitting a Van Gogh painting in a custom editor",
+  "title_zh": "在自制编辑器里把梵高的画拆成图层",
+  "description": "Experiments in a layer-based editor that uses Nano Banana 3 to split a Van Gogh wheat-field painting into separate layers.",
+  "description_zh": "在一个基于图层的编辑器里做的实验，用 Nano Banana 3 把梵高的麦田画拆成多个独立图层",
+  "author": "AkshitVrma",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/AkshitVrma/status/2130542968377659581",
+  "likes": 96,
+  "preview": "assets/gifs/nano-banana-3/021.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130494769638039552/vid/avc1/3348x2160/W7jv6p9Gna-XmIXV.mp4",
+    "duration_s": 43.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 22,
+  "category": "image",
+  "title": "Photoreal chibi doll on the street",
+  "title_zh": "街头写实 Q 版娃娃",
+  "description": "A chibi baby-doll figure in a yellow outfit next to a cookie, rendered by Nano Banana 3 as if photographed on asphalt.",
+  "description_zh": "Nano Banana 3 生成的穿黄色衣服的 Q 版娃娃和一块饼干，像是在柏油路上实拍的效果",
+  "author": "kurenaifuture",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/kurenaifuture/status/2130728119434944568",
+  "likes": 93,
+  "preview": "assets/gifs/nano-banana-3/022.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 23,
+  "category": "image",
+  "title": "\"SMALL LOUD\" premium brand campaign images",
+  "title_zh": "「SMALL LOUD」品牌广告视觉",
+  "description": "A set of premium brand campaign images generated with Nano Banana 3 on ElevenLabs' ElevenCreative from a structured JSON creative-direction prompt.",
+  "description_zh": "在 ElevenLabs 的 ElevenCreative 上用 Nano Banana 3 生成的一组品牌广告图，提示词是结构化的 JSON 创意简报",
+  "author": "Just_sharon7",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Just_sharon7/status/2130750261769773226",
+  "likes": 93,
+  "preview": "assets/gifs/nano-banana-3/023.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 24,
+  "category": "video",
+  "title": "Zero-shot textures from unwrapped UVs",
+  "title_zh": "直接按 UV 展开图生成贴图",
+  "description": "Nano Banana 3 paints textures directly onto unwrapped UV layouts without fine-tuning, then the result is shown on the 3D model.",
+  "description_zh": "不做任何训练，直接让 Nano Banana 3 在展开的 UV 图上画贴图，再贴回 3D 模型上展示",
+  "author": "RealAstropulse",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/RealAstropulse/status/2130794952317714855",
+  "likes": 83,
+  "preview": "assets/gifs/nano-banana-3/024.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130794841885802496/vid/avc1/1000x560/vt1fO5384Xu0lXFT.mp4",
+    "duration_s": 17.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 25,
+  "category": "image",
+  "title": "Lyra prompt test with side-by-side comparison",
+  "title_zh": "Lyra 提示词测试及同题对比",
+  "description": "Nano Banana 3 results for the Lyra test prompt, a scene other models often get wrong, plus a side-by-side comparison against another model.",
+  "description_zh": "用 Nano Banana 3 跑 Lyra 测试题（其他模型常画崩的一题），附一张和其他模型的同题并排对比",
+  "author": "fayequepeerzade",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/fayequepeerzade/status/2130238335683850512",
+  "likes": 78,
+  "preview": "assets/gifs/nano-banana-3/025.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 26,
+  "category": "video",
+  "title": "One photo, one prompt: photoreal edit of a street portrait",
+  "title_zh": "一张照片一条提示词的写实改图",
+  "description": "A real street portrait is edited with a single prompt in Nano Banana 3, and the result is hard to tell apart from an actual photo.",
+  "description_zh": "拿一张真实的街头人像照，用一条提示词在 Nano Banana 3 里改，改出来的画面和真照片几乎分不出来",
+  "author": "KanowskiJoris",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/KanowskiJoris/status/2130718458870477095",
+  "likes": 69,
+  "preview": "assets/gifs/nano-banana-3/026.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130718440780419072/vid/avc1/1280x720/UIl2WJK1899lyf5Z.mp4",
+    "duration_s": 6.4
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 27,
+  "category": "video",
+  "title": "Assassin's Creed-style gameplay from four keyframes",
+  "title_zh": "四张关键帧做出的刺客信条式游玩画面",
+  "description": "From four Nano Banana 3 keyframes, a gameplay-style video follows a hooded character scouting from a rooftop, entering a tavern, checking weapon stats and leaving with an axe and bow.",
+  "description_zh": "用 Nano Banana 3 做四张关键帧，生成一段像刺客信条实机的视频：在屋顶侦察、潜入酒馆、查看武器属性、拿上斧头和弓离开",
+  "author": "Jensenamazing",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Jensenamazing/status/2130577051929420015",
+  "likes": 66,
+  "preview": "assets/gifs/nano-banana-3/027.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130576744252088320/vid/avc1/1920x1080/cnLWkBqSWqpAYa4R.mp4",
+    "duration_s": 10.1
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 28,
+  "category": "video",
+  "title": "Indie game built in 24 hours with all assets from Nano Banana 3",
+  "title_zh": "24 小时做完、素材全由 Nano Banana 3 生成的独立游戏",
+  "description": "A complete indie game made in 24 hours with Spawn 7 for the build and Nano Banana 3 for every asset.",
+  "description_zh": "用 Spawn 7 搭游戏、Nano Banana 3 生成全部美术素材，24 小时做出的一款完整独立游戏",
+  "author": "Pumpnasterr",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Pumpnasterr/status/2130748510442074289",
+  "likes": 64,
+  "preview": "assets/gifs/nano-banana-3/028.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130743943872602112/vid/avc1/1920x1080/_16EfDwGAkdft56C.mp4",
+    "duration_s": 53.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 29,
+  "category": "image",
+  "title": "Photoreal game art generated for a Neon game project",
+  "title_zh": "为 Neon 游戏项目生成的写实美术图",
+  "description": "Images generated by Nano Banana 3 for a game being built with Gemini Neon in Devin; Neon then uses them to make the game.",
+  "description_zh": "在 Devin 里用 Gemini Neon 做游戏时，让 Nano Banana 3 生成的一组游戏美术图，Neon 接着用它们来做游戏",
+  "author": "notjazii",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/notjazii/status/2130732374703198221",
+  "likes": 63,
+  "preview": "assets/gifs/nano-banana-3/029.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 30,
+  "category": "image",
+  "title": "Image 2.6 vs Nano Banana 3 one-shot comparison",
+  "title_zh": "Image 2.6 和 Nano Banana 3 一次出图对比",
+  "description": "One-shot outputs of GPT Image 2.6 (left) and Nano Banana 3 (right) from the same prompt, with the prompt shared in the thread.",
+  "description_zh": "同一提示词一次出图，左边 GPT Image 2.6、右边 Nano Banana 3，提示词在评论串里",
+  "author": "tas_buppan",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/tas_buppan/status/2130676710354059674",
+  "likes": 60,
+  "preview": "assets/gifs/nano-banana-3/030.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 31,
+  "category": "video",
+  "title": "20 consecutive edits: Nano Banana 3 vs GPT Image",
+  "title_zh": "同一张图连改 20 次：Nano Banana 3 对比 GPT Image",
+  "description": "The same image is edited 20 times in a row in Nano Banana 3 and GPT Image; Nano Banana 3 keeps the person consistent but keeps adding sharpening, while GPT drifts into a different person.",
+  "description_zh": "同一张图在 Nano Banana 3 和 GPT Image 里各连续修改 20 次：Nano Banana 3 人物一致性很强，但锐化越叠越重，有手机涂抹感；GPT 改到最后已经不是同一个人",
+  "author": "UFO2002616",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/UFO2002616/status/2130636766550057337",
+  "likes": 60,
+  "preview": "assets/gifs/nano-banana-3/031.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130636611327246336/vid/avc1/1440x1080/zmopDtD8q1BXK0kv.mp4",
+    "duration_s": 17.1
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 32,
+  "category": "image",
+  "title": "Logo to 3D glass icon in two steps",
+  "title_zh": "两步把 Logo 做成 3D 玻璃图标",
+  "description": "A two-step Nano Banana 3 workflow with prompts that converts a flat logo into a 3D glass-style icon, with several examples.",
+  "description_zh": "用 Nano Banana 3 两步把平面 Logo 变成 3D 玻璃质感图标，附提示词和多个示例",
+  "author": "aecyydesign",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/aecyydesign/status/2130739470605635925",
+  "likes": 59,
+  "preview": "assets/gifs/nano-banana-3/032.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 33,
+  "category": "image",
+  "title": "Anime girl sticker set",
+  "title_zh": "二次元少女贴纸",
+  "description": "A set of anime girl stickers generated with Nano Banana 3 in the Gemini app.",
+  "description_zh": "在 Gemini 里用 Nano Banana 3 生成的一组二次元少女贴纸",
+  "author": "798145343h",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/798145343h/status/2130697739688358354",
+  "likes": 59,
+  "preview": "assets/gifs/nano-banana-3/033.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 34,
+  "category": "image",
+  "title": "Photoreal girl with a cat on her head",
+  "title_zh": "头顶趴着猫的女生写实照",
+  "description": "A photorealistic portrait of a girl with a cat lying on her head, generated with Nano Banana 3.",
+  "description_zh": "Nano Banana 3 生成的写实人像，女生头上趴着一只猫",
+  "author": "AI_photo_F101",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/AI_photo_F101/status/2130785535409152199",
+  "likes": 57,
+  "preview": "assets/gifs/nano-banana-3/034.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 35,
+  "category": "image",
+  "title": "Tennis fashion editorial with an oversized racket",
+  "title_zh": "巨型球拍的网球时尚大片",
+  "description": "A high-fashion sports editorial of a tennis player in all white posing with a sculpture-sized racket, generated by Nano Banana 3 with the full prompt shared.",
+  "description_zh": "用 Nano Banana 3 生成的网球时尚大片，全白装束的运动员倚着像雕塑一样巨大的球拍，附完整提示词",
+  "author": "AIwithkhan",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/AIwithkhan/status/2130676690930262091",
+  "likes": 57,
+  "preview": "assets/gifs/nano-banana-3/035.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 36,
+  "category": "video",
+  "title": "Cleaning up Grok video frames with Nano Banana 3",
+  "title_zh": "用 Nano Banana 3 清理 Grok 视频帧",
+  "description": "Nano Banana 3 is used frame by frame to clean up a Grok-generated video, compared against the original, with less texture swim than GPT Image 2.5/2.6.",
+  "description_zh": "把 Grok 生成的视频逐帧交给 Nano Banana 3 清理画面，和原视频上下对照；纹理闪烁比 GPT Image 2.5/2.6 少",
+  "author": "AIWarper",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/AIWarper/status/2130686609381368291",
+  "likes": 56,
+  "preview": "assets/gifs/nano-banana-3/036.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130686023390937089/vid/avc1/1280x1408/y7d5fjLba2Ovo-R4.mp4",
+    "duration_s": 14.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 37,
+  "category": "video",
+  "title": "Rainy-night ocean ASMR from a generated mel spectrogram",
+  "title_zh": "由生成的梅尔频谱图还原出雨夜海浪 ASMR",
+  "description": "Nano Banana 3 generates a mel spectrogram of rain and gentle waves from a prompt, which is then converted into an audio file.",
+  "description_zh": "让 Nano Banana 3 按提示词画一张雨夜加舒缓海浪的梅尔频谱图，再把频谱图转成音频文件",
+  "author": "austinit",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/austinit/status/2130680292428157290",
+  "likes": 56,
+  "preview": "assets/gifs/nano-banana-3/037.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130679704420286464/vid/avc1/1700x1080/JDw-RNXNmxdaGx4a.mp4",
+    "duration_s": 21.3
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 38,
+  "category": "image",
+  "title": "Adding a forgotten cat tail with local editing",
+  "title_zh": "局部编辑补上忘画的猫尾巴",
+  "description": "Before and after of a Nano Banana 3 edit that adds a missing cat tail to a character; the same tool can change only eye color or only clothing.",
+  "description_zh": "用 Nano Banana 3 给角色补上忘了画的猫尾巴，前后对比；同样能只改瞳色或只换衣服",
+  "author": "ComikeMaster",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/ComikeMaster/status/2130781216232403282",
+  "likes": 54,
+  "preview": "assets/gifs/nano-banana-3/038.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 39,
+  "category": "video",
+  "title": "Explainer video on automatic layer separation",
+  "title_zh": "自动分层功能讲解短片",
+  "description": "A short video made with Gemini and Nano Banana 3 showing how complex illustrations are split into layers automatically, with the hidden background filled in.",
+  "description_zh": "用 Gemini 和 Nano Banana 3 做的讲解短片，演示复杂插画自动拆成图层、被遮挡的背景也会自动补全",
+  "author": "mmmiyama_D",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/mmmiyama_D/status/2130785838267326602",
+  "likes": 53,
+  "preview": "assets/gifs/nano-banana-3/039.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130785814074564608/vid/avc1/1080x1920/rRFFlprORC3KWtYS.mp4?tag=16",
+    "duration_s": 30.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 40,
+  "category": "image",
+  "title": "Anime illustration in a blue lolita dress",
+  "title_zh": "蓝色洛丽塔裙装的二次元插画",
+  "description": "A full-cover anime illustration of a girl in a blue lolita dress, regenerated with Nano Banana 3.",
+  "description_zh": "用 Nano Banana 3 重新生成的全封面二次元插画，穿蓝色洛丽塔裙的女孩",
+  "author": "AsunaTK492629",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/AsunaTK492629/status/2130803451471036906",
+  "likes": 52,
+  "preview": "assets/gifs/nano-banana-3/040.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 41,
+  "category": "video",
+  "title": "Seven transparent layers from one still, animated with HappyWan",
+  "title_zh": "一张图拆 7 个透明图层，再用 HappyWan 动起来",
+  "description": "Nano Banana 3 splits a still landscape into 7 clean transparent layers, including the lake reflection and foreground pine branches, and Higgsfield HappyWan animates them.",
+  "description_zh": "用 Nano Banana 3 把一张静态风景图拆成 7 个干净的透明图层，湖面倒影和前景松枝都能单独抠出，再交给 Higgsfield HappyWan 做成视频",
+  "author": "gkxspace",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/gkxspace/status/2130711981699293395",
+  "likes": 50,
+  "preview": "assets/gifs/nano-banana-3/041.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130711888556359680/vid/avc1/1440x1080/Omv4S1ZSH6A-yQWt.mp4",
+    "duration_s": 9.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 42,
+  "category": "video",
+  "title": "E-bike landing page rebuilt with the parallax skill",
+  "title_zh": "用视差技能重做的电动自行车落地页",
+  "description": "An e-bike landing page rebuilt with Google's open-source nano-banana-parallax skill, with Nano Banana 3 generating the layered imagery behind the parallax scrolling and transitions.",
+  "description_zh": "用 Google 开源的 nano-banana-parallax 技能重做电动自行车落地页，视差滚动和转场用的分层图全部由 Nano Banana 3 生成",
+  "author": "hqmank",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/hqmank/status/2130647146240286849",
+  "likes": 49,
+  "preview": "assets/gifs/nano-banana-3/042.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130646966279553024/vid/avc1/3676x2160/bK_Y9IamOahLBmKi.mp4",
+    "duration_s": 10.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 43,
+  "category": "image",
+  "title": "Justice League in a knitted style",
+  "title_zh": "针织风格的正义联盟",
+  "description": "Justice League heroes such as Batman and Superman reimagined as knitted yarn figures in knitted scenes, generated with Nano Banana 3.",
+  "description_zh": "用 Nano Banana 3 把蝙蝠侠、超人等正义联盟英雄重绘成毛线针织风格，连场景也是针织的",
+  "author": "kepochnik",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/kepochnik/status/2130673306143703108",
+  "likes": 47,
+  "preview": "assets/gifs/nano-banana-3/043.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 44,
+  "category": "video",
+  "title": "AI action film workflow with Nano Banana 3 and HappyWan",
+  "title_zh": "Nano Banana 3 加 HappyWan 的 AI 动作片工作流",
+  "description": "A breakdown of an action-video workflow: Nano Banana 3 builds the key frames and HappyWan turns them into an action sequence, with the resulting clip attached.",
+  "description_zh": "拆解一套 AI 动作视频工作流：先用 Nano Banana 3 做关键画面，再用 HappyWan 生成动作镜头，附上按这套流程做出的成片",
+  "author": "Saccc_c",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Saccc_c/status/2130701112219181112",
+  "likes": 47,
+  "preview": "assets/gifs/nano-banana-3/044.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130700735377747968/vid/avc1/1600x1200/3sS3r33gDRq2P7dE.mp4",
+    "duration_s": 17.3
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 45,
+  "category": "web",
+  "title": "Layered anime illustration with depth parallax",
+  "title_zh": "可转动视差的分层二次元插画",
+  "description": "An anime illustration from Nano Banana 3 split into stacked depth layers and turned into an interactive parallax piece by Gemini 4 Neon.",
+  "description_zh": "用 Nano Banana 3 出二次元插画并拆成前后层，再由 Gemini 4 Neon 做成可交互、能看出层次的视差作品",
+  "author": "amun_dgx",
+  "url": "https://claude.ai/artifact/WnCzxoZ1C42S7ZbzfcTgXV",
+  "extra_links": [],
+  "post": "https://x.com/amun_dgx/status/2130700168865722744",
+  "likes": 47,
+  "preview": "assets/gifs/nano-banana-3/045.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130697535694213120/vid/avc1/918x1376/ULpny_nSITQrcqze.mp4",
+    "duration_s": 4.3
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 46,
+  "category": "video",
+  "title": "2D samurai action game built in Antigravity",
+  "title_zh": "在 Antigravity 里做的 2D 武士动作游戏",
+  "description": "A 2D action game with a frog samurai boss fight in a moonlit shrine, made with Nano Banana 3 for art and Gemini 4 Neon inside Antigravity for the code.",
+  "description_zh": "在 Antigravity 里用 Gemini 4 Neon 写代码、Nano Banana 3 出美术，做出的 2D 动作游戏，场景是月夜神社里对战蛤蟆武士 Boss",
+  "author": "ai_for_success",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/ai_for_success/status/2130702043732136080",
+  "likes": 46,
+  "preview": "assets/gifs/nano-banana-3/046.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130701900752506887/vid/avc1/3840x2160/UdM_iesGfYsIebwl.mp4",
+    "duration_s": 35.9
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 47,
+  "category": "video",
+  "title": "Three websites in different styles with the parallax skill",
+  "title_zh": "用视差技能一次做出三个不同风格的网站",
+  "description": "Using Nano Banana 3's native transparency and the open-source nano-banana-parallax skill (installed via npx skills add google-gemini/demolab), an agent builds three parallax websites in distinct visual styles.",
+  "description_zh": "利用 Nano Banana 3 原生透明背景和开源的 nano-banana-parallax 技能（npx skills add google-gemini/demolab 安装），让 agent 一次做出三个视觉风格各异的视差网站",
+  "author": "JackWoth98",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/JackWoth98/status/2130720579183689770",
+  "likes": 43,
+  "preview": "assets/gifs/nano-banana-3/047.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130719224632877056/vid/avc1/1920x1080/VHTqBCRmLwjukXpD.mp4",
+    "duration_s": 26.2
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 48,
+  "category": "video",
+  "title": "Pixel-art teahouse with real-time global illumination",
+  "title_zh": "实时全局光照的像素风茶楼",
+  "description": "A 2D pixel-art teahouse is split by Nano Banana 3 into 8 texture layers, then lit in WebGL2 with real-time GI, contact shadows and a draggable point light, cycling from dawn to late night.",
+  "description_zh": "一张 2D 像素茶楼用 Nano Banana 3 拆成 8 层贴图，在 WebGL2 里加上实时全局光照、接触阴影和可拖拽点光源，纯靠像素贴图跑出从清晨到深夜的光影变化",
+  "author": "xwyAdam",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/xwyAdam/status/2130759737239318586",
+  "likes": 43,
+  "preview": "assets/gifs/nano-banana-3/048.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130759023322656768/vid/avc1/978x730/CAMrwV8oIvYjdnQz.mp4",
+    "duration_s": 96.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 49,
+  "category": "video",
+  "title": "Live2D-style animation of an illustration",
+  "title_zh": "把插画做成 Live2D 风格动画",
+  "description": "An illustration split into parts with Nano Banana 3 and animated in a Live2D-like style.",
+  "description_zh": "用 Nano Banana 3 拆分插画部件，做成 Live2D 风格的动态效果",
+  "author": "sarischerika",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/sarischerika/status/2130689204946686312",
+  "likes": 43,
+  "preview": "assets/gifs/nano-banana-3/049.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130688598001463296/vid/avc1/1080x1440/VDUswppd1NASyexB.mp4",
+    "duration_s": 46.6
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 50,
+  "category": "video",
+  "title": "Paris Jazz poster made in a Nano Banana 3 studio app",
+  "title_zh": "在 Nano Banana 3 工作台里做 Paris Jazz 海报",
+  "description": "A screen recording of a Nano Banana 3 studio interface generating and editing a \"Paris Jazz 2026\" poster.",
+  "description_zh": "录屏演示在一个 Nano Banana 3 工作台界面里生成并调整「Paris Jazz 2026」爵士音乐节海报",
+  "author": "mrgris",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/mrgris/status/2130594762793394283",
+  "likes": 42,
+  "preview": "assets/gifs/nano-banana-3/050.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130593975375454208/vid/avc1/1920x1080/Giadp4_qoKv2QAEu.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 51,
+  "category": "image",
+  "title": "Infographic about Nano Banana 3 made by Nano Banana 3",
+  "title_zh": "Nano Banana 3 自己画的自我介绍信息图",
+  "description": "A Japanese infographic generated by Nano Banana 3 summarizing its own release timeline, key features (object editing, layer decomposition, transparent PNG, SVG export) and specs.",
+  "description_zh": "让 Nano Banana 3 自己画的日文信息图，梳理了 Nano Banana 系列时间线、对象编辑、图层分解、透明 PNG、SVG 导出等新功能和规格",
+  "author": "studiomasakaki",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/studiomasakaki/status/2130648619837690034",
+  "likes": 42,
+  "preview": "assets/gifs/nano-banana-3/051.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 52,
+  "category": "video",
+  "title": "Webcam laser harp and theremin",
+  "title_zh": "摄像头控制的激光竖琴和特雷门琴",
+  "description": "A webcam-controlled laser harp and theremin instrument built in Antigravity with Gemini Neon, using Nano Banana 3 for visuals.",
+  "description_zh": "在 Antigravity 里用 Gemini Neon 写、Nano Banana 3 出视觉，做出一个靠摄像头手势演奏的激光竖琴和特雷门琴",
+  "author": "sunset_evm",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/sunset_evm/status/2130666932038979631",
+  "likes": 41,
+  "preview": "assets/gifs/nano-banana-3/052.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130666742569414656/vid/avc1/1920x1080/TJKsOaeD8MC7IOoa.mp4",
+    "duration_s": 40.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 53,
+  "category": "video",
+  "title": "Playing with layer decomposition on a sci-fi scene",
+  "title_zh": "科幻场景的图层分解演示",
+  "description": "A demo of Nano Banana 3 layer decomposition on a dark sci-fi tunnel image, with the separated layers moving independently.",
+  "description_zh": "用 Nano Banana 3 把一张暗色科幻隧道图拆成图层，各层分开运动的效果演示",
+  "author": "super_bonochin",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/super_bonochin/status/2130656113876205579",
+  "likes": 41,
+  "preview": "assets/gifs/nano-banana-3/053.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130655518486077442/vid/avc1/1920x1080/3MYG7y6WpE_NAPWB.mp4",
+    "duration_s": 28.4
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 54,
+  "category": "image",
+  "title": "Night Flash Film style preset",
+  "title_zh": "「夜间闪光胶片」风格预设",
+  "description": "A Night Flash Film look made with Nano Banana 3 and shared as a reusable Gemini style link, with sample images.",
+  "description_zh": "用 Nano Banana 3 做的夜间闪光灯胶片风格，以 Gemini 共享风格链接发布，可直接套用，附示例图",
+  "author": "SDT_side",
+  "url": "https://gemini.google.com/shared-style/46c8bf65-4cee-4412-9246-20d49c7f5494.XpnObmpfnYnTA8cPEWhpOA",
+  "extra_links": [],
+  "post": "https://x.com/SDT_side/status/2130640488810402035",
+  "likes": 40,
+  "preview": "assets/gifs/nano-banana-3/054.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 55,
+  "category": "image",
+  "title": "Photorealism showcase set",
+  "title_zh": "写实人像作品集",
+  "description": "Six photorealistic images generated with Nano Banana 3 to show how close its realism has come to real photos.",
+  "description_zh": "六张用 Nano Banana 3 生成的写实图，展示它在写实感上的进步",
+  "author": "DeepBlueX0",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/DeepBlueX0/status/2130370609339338810",
+  "likes": 33,
+  "preview": "assets/gifs/nano-banana-3/055.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 56,
+  "category": "image",
+  "title": "8K images and per-object layers",
+  "title_zh": "8K 出图与逐物体分层",
+  "description": "A set of test images from several days with Nano Banana 3, covering 8K output and splitting every object in an image into editable layers.",
+  "description_zh": "测试 Nano Banana 3 几天后的一组作品，展示 8K 出图以及把画面里每个物体拆成可编辑图层",
+  "author": "SebJefferies",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/SebJefferies/status/2130347755377737913",
+  "likes": 30,
+  "preview": "assets/gifs/nano-banana-3/056.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 57,
+  "category": "image",
+  "title": "Product shot test with realistic frost",
+  "title_zh": "带真实霜感的产品图测试",
+  "description": "A product photography test from Nano Banana 3, with fine details such as frost on the packaging.",
+  "description_zh": "Nano Banana 3 的产品摄影测试，包装上的霜等细节表现到位",
+  "author": "fayequepeerzade",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/fayequepeerzade/status/2130143341899890771",
+  "likes": 26,
+  "preview": "assets/gifs/nano-banana-3/057.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 58,
+  "category": "image",
+  "title": "GPT Image 2.6 vs Nano Banana 3: Eastern fantasy and anime stills",
+  "title_zh": "GPT Image 2.6 和 Nano Banana 3 东方奇幻、日系动画剧照同题对比",
+  "description": "Same-prompt comparison of GPT Image 2.6 and Nano Banana 3 on Chinese Eastern fantasy and Japanese anime film stills; the author finds GPT Image 2.6 still ahead on anime.",
+  "description_zh": "同一提示词对比 GPT Image 2.6 和 Nano Banana 3，题材是中式东方奇幻和日系动画电影剧照；作者结论是 Nano Banana 3 有进步，但二次元还是 GPT Image 2.6 更好",
+  "author": "TqMiracle18260",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/TqMiracle18260/status/2130453203745743107",
+  "likes": 22,
+  "preview": "assets/gifs/nano-banana-3/058.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 59,
+  "category": "web",
+  "title": "Turn a picture and its NB3 maps into an orbitable 3D scene",
+  "title_zh": "用图片及其 NB3 贴图拼出可环绕查看的 3D 场景",
+  "description": "Open-source three.js viewer that combines an image with its Nano Banana 3 depth, normal, segment and layer maps into a 3D scene you can orbit; four core files.",
+  "description_zh": "开源的 three.js 查看器，把一张图和 Nano Banana 3 生成的深度、法线、分割、图层贴图合成可以环绕查看的 3D 场景，核心只有 4 个文件",
+  "author": "xikhar",
+  "url": "https://xikhar.github.io/playbanana3/",
+  "extra_links": [],
+  "post": "https://github.com/xikhar/playbanana3",
+  "likes": null,
+  "preview": "assets/gifs/nano-banana-3/059.jpg",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 60,
+  "category": "web",
+  "title": "Lightroom-style relighting for any photo",
+  "title_zh": "Lightroom 式的照片重新打光工具",
+  "description": "Open-source browser tool for relighting any photo with a Lightroom-style light rig, rendered by Nano Banana 3 through fal.",
+  "description_zh": "开源的网页工具，用类似 Lightroom 的灯光面板给任意照片重新打光，通过 fal 调用 Nano Banana 3 渲染",
+  "author": "egebese",
+  "url": "https://egebese.github.io/lightstage/",
+  "extra_links": [],
+  "post": "https://github.com/egebese/lightstage",
+  "likes": null,
+  "preview": "assets/gifs/nano-banana-3/060.gif",
+  "videos": [],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ }
+]

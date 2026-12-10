@@ -5,16 +5,16 @@
 <h3>用最新 AI 模型做出来、能直接打开的作品，按厂商和模型分类整理。</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![作品](https://img.shields.io/badge/%E4%BD%9C%E5%93%81-1266-6b4eff)
-![模型](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3-ff7a59)
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--03-2ea44f)
+![作品](https://img.shields.io/badge/%E4%BD%9C%E5%93%81-1419-6b4eff)
+![模型](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-5-ff7a59)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--10-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文**
 
 </div>
 
-共收录 1266 个作品，覆盖 3 个模型，每个作品都附动图预览和作者署名。有新模型发布就更新。
+共收录 1419 个作品，覆盖 5 个模型，每个作品都附动图预览和作者署名。有新模型发布就更新。
 
 ## 📑 目录
 
@@ -23,9 +23,11 @@
 | **Anthropic · Claude** | [Claude Fable 5.2](#claude-fable-52) | 2026-11-09 | 439 |
 |  | [Claude Opus 5.5](#claude-opus-55) | 2026-09-22 | 805 |
 |  | [Claude Opus 5.6](#claude-opus-56) | ⚠️ 未官方发布 | 22 |
-| **OpenAI · GPT** | GPT-6.2 Astra | 2026-11-17 | 收录中 |
+| **OpenAI · GPT** | [GPT-6.3](#gpt-63) | ⚠️ 未官方发布 | 93 |
+|  | GPT-6.2 Astra | 2026-11-17 | 收录中 |
 |  | GPT-6.2 Sol | 2026-11-17 | 收录中 |
-| **Google · Gemini** | Gemini 4 Neon | 2026-11-18 | 收录中 |
+| **Google · Gemini** | [Nano Banana 3](#nano-banana-3) | 2026-12-08 | 60 |
+|  | Gemini 4 Neon | 2026-11-18 | 收录中 |
 | **DeepSeek 深度求索** | DeepSeek V4.1 Flash | 2026-10-17 | 收录中 |
 | **阿里 · 通义千问** | Qwen4-Max | 2026-11-16 | 收录中 |
 | **月之暗面 · Kimi** | Kimi K3.1 Pro | 2026-11-06 | 收录中 |
@@ -83,42 +85,42 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hackertube.org/"><img src="assets/gifs/claude-opus-5.5/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
-<b><a href="https://hackertube.org/">HackerTube 用 HN 评论筛出的视频站</a></b><br>
-<sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">▶ 视频</a></sub><br>
-<sub>把 HN 20 年里 4,300 万条评论过滤成 6,454 个反复被推荐的视频，做成不用登录的视频站；作者说用 Opus 5.5 花了约 2 小时。</sub>
+<a href="https://langcore-live2d-studio.togetherconsider.workers.dev"><img src="assets/gifs/nano-banana-3/001.gif" width="100%" alt="一张立绘拆出 47 个部件的 Live2D 模型"></a><br>
+<b><a href="https://langcore-live2d-studio.togetherconsider.workers.dev">一张立绘拆出 47 个部件的 Live2D 模型</a></b><br>
+<sub>Nano Banana 3 · <a href="https://x.com/misakagogogo">@misakagogogo</a> · ♥ 4.1k · <a href="https://x.com/misakagogogo/status/2130546112713179347">▶ 视频</a></sub><br>
+<sub>用 Nano Banana 3 把一张角色立绘拆成 47 个部件：对齐到像素的刘海、7 层眼睛、5 层 AIUEO 口型，外加衣服和头发分层，再用不依赖 SDK 的 WebGL2 Live2D 在浏览器里驱动起来</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
-<b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
-<sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
-<sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
+<a href="https://x.com/fofrAI/status/2130742061485711704"><img src="assets/gifs/nano-banana-3/002.gif" width="100%" alt="一张图同时生成精灵动画帧和配套音效频谱图"></a><br>
+<b><a href="https://x.com/fofrAI/status/2130742061485711704">一张图同时生成精灵动画帧和配套音效频谱图</a></b><br>
+<sub>Nano Banana 3 · <a href="https://x.com/fofrAI">@fofrAI</a> · ♥ 2.1k</sub><br>
+<sub>用一条长提示词让 Nano Banana 3 一次输出一组精灵动画帧，外加和动作时间对齐的音频频谱图，再把频谱图还原成声音</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
-<b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">像玩策略游戏一样管理仓库的工业软件界面</a></b><br>
-<sub>Claude Opus 5.5 · <a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 25.4k</sub><br>
-<sub></sub>
+<a href="https://x.com/auryh_official/status/2130730081945608596"><img src="assets/gifs/nano-banana-3/003.gif" width="100%" alt="一天做出的 Live2D 角色回合制游戏原型"></a><br>
+<b><a href="https://x.com/auryh_official/status/2130730081945608596">一天做出的 Live2D 角色回合制游戏原型</a></b><br>
+<sub>Nano Banana 3 · <a href="https://x.com/auryh_official">@auryh_official</a> · ♥ 1.6k</sub><br>
+<sub>一个带 Live2D 风格兔女郎角色和回合制指令菜单的游戏画面，美术用 Nano Banana 3、代码用 Antigravity，一天做完；作者说以前手工做花了一年</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/claude-opus-5.5/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">一头用乳房跑步的奶牛</a></b><br>
-<sub>Claude Opus 5.5 · <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
-<sub></sub>
+<a href="https://x.com/Atomic0111/status/2130749410581868805"><img src="assets/gifs/nano-banana-3/004.gif" width="100%" alt="Blender 里单面平面上的一键视差材质"></a><br>
+<b><a href="https://x.com/Atomic0111/status/2130749410581868805">Blender 里单面平面上的一键视差材质</a></b><br>
+<sub>Nano Banana 3 · <a href="https://x.com/Atomic0111">@Atomic0111</a> · ♥ 1.2k</sub><br>
+<sub>在 Blender 里用 Nano Banana 3 生成贴图和深度信息做视差材质，只有一个面的平面也能渲染出立体的浮雕效果</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/claude-opus-5.5/127.gif" width="100%" alt="一句话让它做 15 秒动效简历作品集"></a><br>
-<b><a href="https://x.com/stephanlivera/status/2103315922098470926">一句话让它做 15 秒动效简历作品集</a></b><br>
-<sub>Claude Opus 5.5 · <a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k</sub><br>
-<sub></sub>
+<a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="assets/gifs/gpt-6.3/001.gif" width="100%" alt="木桩雕玩具士兵 · GPT-6.3 Astra 对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129369655806713966">木桩雕玩具士兵 · GPT-6.3 Astra 对比 Opus 5.6</a></b><br>
+<sub>GPT-6.3（⚠️ 未官方发布） · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 986</sub><br>
+<sub>同一张参考图、同一个任务，两个模型从一截木桩雕出玩具士兵；GPT-6.3 Astra 用时 15 分钟、花费 5.38 美元，Opus 5.6 用时 21 分钟、花费 7.98 美元</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://littleprince.dev/"><img src="assets/gifs/claude-opus-5.5/003.gif" width="100%" alt="The Little Prince: Across the Stars 小王子 3D 剧情游戏"></a><br>
-<b><a href="https://littleprince.dev/">The Little Prince: Across the Stars 小王子 3D 剧情游戏</a></b><br>
-<sub>Claude Opus 5.5 · <a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 17.2k · <a href="https://x.com/Saccc_c/status/2109962425512734739">▶ 视频</a></sub><br>
-<sub>花了 16 天，用 Opus 5.5 配合 Tripo 和 Blender，把《小王子》里的每颗星球做成可以探索的 3D 场景，串成一个剧情游戏</sub>
+<a href="https://x.com/mika_box/status/2130755324026261853"><img src="assets/gifs/nano-banana-3/005.gif" width="100%" alt="把漫画分镜变成动画片段"></a><br>
+<b><a href="https://x.com/mika_box/status/2130755324026261853">把漫画分镜变成动画片段</a></b><br>
+<sub>Nano Banana 3 · <a href="https://x.com/mika_box">@mika_box</a> · ♥ 738</sub><br>
+<sub>先用 Nano Banana 3 画黑白漫画分镜，再交给 Higgsfield 上的 HappyWan 作参考，生成上色的动画片段</sub>
 </td>
 </tr>
 </table>
@@ -281,11 +283,111 @@
 
 ## OpenAI · GPT
 
+<a id="gpt-63"></a>
+
+### GPT-6.3 · 93 个作品 · 未官方发布
+
+> ⚠️ GPT-6.3 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="assets/gifs/gpt-6.3/001.gif" width="100%" alt="木桩雕玩具士兵 · GPT-6.3 Astra 对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129369655806713966">木桩雕玩具士兵 · GPT-6.3 Astra 对比 Opus 5.6</a></b><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 986</sub><br>
+<sub>同一张参考图、同一个任务，两个模型从一截木桩雕出玩具士兵；GPT-6.3 Astra 用时 15 分钟、花费 5.38 美元，Opus 5.6 用时 21 分钟、花费 7.98 美元</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mylesBaiM/status/2129258230702583829"><img src="assets/gifs/gpt-6.3/002.gif" width="100%" alt="复刻《天气之子》云海 · GPT-6.3 Astra 对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/mylesBaiM/status/2129258230702583829">复刻《天气之子》云海 · GPT-6.3 Astra 对比 Opus 5.6</a></b><br>
+<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · ♥ 586</sub><br>
+<sub>同一段提示词让两个模型复刻《天气之子》里的云海天空；Opus 5.6 的版本是此前灰测时留下的</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="assets/gifs/gpt-6.3/003.gif" width="100%" alt="照片捏猫 · GPT-6.3 Astra 对比 Opus 5.6、Neon 4"></a><br>
+<b><a href="https://x.com/Lumesssss/status/2130421958408044773">照片捏猫 · GPT-6.3 Astra 对比 Opus 5.6、Neon 4</a></b><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · ♥ 439</sub><br>
+<sub>给一张猫的照片，提示词只有一句「做出我最喜欢的猫」，三个模型各自雕出 3D 猫；GPT-6.3 Astra 用时 61 分钟、4.20 美元，Opus 5.6 用时 83 分钟、13.60 美元，Neon 4 用时 44 分钟、2.90 美元</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Smlay_ero/status/2130588809150840975"><img src="assets/gifs/gpt-6.3/004.gif" width="100%" alt="云雾群山间的巨龙"></a><br>
+<b><a href="https://x.com/Smlay_ero/status/2130588809150840975">云雾群山间的巨龙</a></b><br>
+<sub><a href="https://x.com/Smlay_ero">@Smlay_ero</a> · ♥ 329</sub><br>
+<sub>月光下云雾缭绕的群山间盘着一条鳞片分明的巨龙，用 GPT-6.3 Astra 做的动画场景</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2129988062264307994"><img src="assets/gifs/gpt-6.3/005.gif" width="100%" alt="按古法建造巨石阵 · GPT-6.3 Astra 对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/0chob/status/2129988062264307994">按古法建造巨石阵 · GPT-6.3 Astra 对比 Opus 5.6</a></b><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · ♥ 317</sub><br>
+<sub>只给一张照片，按 4500 年前的方法把巨石阵建起来：GPT-6.3 Astra 用雪橇拖来石块，靠绳索和木架立起，再把横梁架上去；Opus 5.6 跑的是同一段提示词</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2129514686630539387"><img src="assets/gifs/gpt-6.3/006.gif" width="100%" alt="秋日林道拉力赛 · GPT-6.3 Astra 对比 Opus 5.6"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2129514686630539387">秋日林道拉力赛 · GPT-6.3 Astra 对比 Opus 5.6</a></b><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · ♥ 316</sub><br>
+<sub>同一个任务，做一辆在秋日林道上飞驰的 3D 拉力赛车；GPT-6.3 Astra 用时 12 分钟，Opus 5.6 用时 35 分钟，均为 XHigh 档</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="models/openai/gpt-6.3.zh-CN.md">查看全部 93 个 →</a></b></p>
+
 > 收录中：GPT-6.2 Astra、GPT-6.2 Sol
 
 ---
 
 ## Google · Gemini
+
+<a id="nano-banana-3"></a>
+
+### Nano Banana 3 · 60 个作品 · 2026-12-08 发布
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://langcore-live2d-studio.togetherconsider.workers.dev"><img src="assets/gifs/nano-banana-3/001.gif" width="100%" alt="一张立绘拆出 47 个部件的 Live2D 模型"></a><br>
+<b><a href="https://langcore-live2d-studio.togetherconsider.workers.dev">一张立绘拆出 47 个部件的 Live2D 模型</a></b><br>
+<sub><a href="https://x.com/misakagogogo">@misakagogogo</a> · ♥ 4.1k · <a href="https://x.com/misakagogogo/status/2130546112713179347">▶ 视频</a></sub><br>
+<sub>用 Nano Banana 3 把一张角色立绘拆成 47 个部件：对齐到像素的刘海、7 层眼睛、5 层 AIUEO 口型，外加衣服和头发分层，再用不依赖 SDK 的 WebGL2 Live2D 在浏览器里驱动起来</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fofrAI/status/2130742061485711704"><img src="assets/gifs/nano-banana-3/002.gif" width="100%" alt="一张图同时生成精灵动画帧和配套音效频谱图"></a><br>
+<b><a href="https://x.com/fofrAI/status/2130742061485711704">一张图同时生成精灵动画帧和配套音效频谱图</a></b><br>
+<sub><a href="https://x.com/fofrAI">@fofrAI</a> · ♥ 2.1k</sub><br>
+<sub>用一条长提示词让 Nano Banana 3 一次输出一组精灵动画帧，外加和动作时间对齐的音频频谱图，再把频谱图还原成声音</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/auryh_official/status/2130730081945608596"><img src="assets/gifs/nano-banana-3/003.gif" width="100%" alt="一天做出的 Live2D 角色回合制游戏原型"></a><br>
+<b><a href="https://x.com/auryh_official/status/2130730081945608596">一天做出的 Live2D 角色回合制游戏原型</a></b><br>
+<sub><a href="https://x.com/auryh_official">@auryh_official</a> · ♥ 1.6k</sub><br>
+<sub>一个带 Live2D 风格兔女郎角色和回合制指令菜单的游戏画面，美术用 Nano Banana 3、代码用 Antigravity，一天做完；作者说以前手工做花了一年</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Atomic0111/status/2130749410581868805"><img src="assets/gifs/nano-banana-3/004.gif" width="100%" alt="Blender 里单面平面上的一键视差材质"></a><br>
+<b><a href="https://x.com/Atomic0111/status/2130749410581868805">Blender 里单面平面上的一键视差材质</a></b><br>
+<sub><a href="https://x.com/Atomic0111">@Atomic0111</a> · ♥ 1.2k</sub><br>
+<sub>在 Blender 里用 Nano Banana 3 生成贴图和深度信息做视差材质，只有一个面的平面也能渲染出立体的浮雕效果</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mika_box/status/2130755324026261853"><img src="assets/gifs/nano-banana-3/005.gif" width="100%" alt="把漫画分镜变成动画片段"></a><br>
+<b><a href="https://x.com/mika_box/status/2130755324026261853">把漫画分镜变成动画片段</a></b><br>
+<sub><a href="https://x.com/mika_box">@mika_box</a> · ♥ 738</sub><br>
+<sub>先用 Nano Banana 3 画黑白漫画分镜，再交给 Higgsfield 上的 HappyWan 作参考，生成上色的动画片段</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/JungleSilicon/status/2130768172563488923"><img src="assets/gifs/nano-banana-3/006.gif" width="100%" alt="用高斯泼溅渲染程序化的栅栏和草地"></a><br>
+<b><a href="https://x.com/JungleSilicon/status/2130768172563488923">用高斯泼溅渲染程序化的栅栏和草地</a></b><br>
+<sub><a href="https://x.com/JungleSilicon">@JungleSilicon</a> · ♥ 552</sub><br>
+<sub>用 Nano Banana 3 生成视觉素材，配合高斯泼溅（splats）渲染程序化生成的栅栏、石块和草地场景</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="models/google/nano-banana-3.zh-CN.md">查看全部 60 个 →</a></b></p>
 
 > 收录中：Gemini 4 Neon
 

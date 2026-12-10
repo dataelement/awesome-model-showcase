@@ -1,0 +1,2153 @@
+[
+ {
+  "id": 1,
+  "category": "video",
+  "title": "Toy soldier carved from a log — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "木桩雕玩具士兵 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Given the same reference and task, both models carved a toy soldier out of a wooden log; GPT-6.3 Astra took 15 minutes and $5.38, Opus 5.6 took 21 minutes and $7.98.",
+  "description_zh": "同一张参考图、同一个任务，两个模型从一截木桩雕出玩具士兵；GPT-6.3 Astra 用时 15 分钟、花费 5.38 美元，Opus 5.6 用时 21 分钟、花费 7.98 美元",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2129369655806713966",
+  "likes": 986,
+  "preview": "assets/gifs/gpt-6.3/001.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 2,
+  "category": "video",
+  "title": "Weathering With You sky scene — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "复刻《天气之子》云海 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "With the same prompt, both models recreated the storm-cloud sky from the anime film Weathering With You; the Opus 5.6 clip was saved from an earlier gray-test run.",
+  "description_zh": "同一段提示词让两个模型复刻《天气之子》里的云海天空；Opus 5.6 的版本是此前灰测时留下的",
+  "author": "mylesBaiM",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/mylesBaiM/status/2129258230702583829",
+  "likes": 586,
+  "preview": "assets/gifs/gpt-6.3/002.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4",
+    "duration_s": 60.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 3,
+  "category": "video",
+  "title": "Sculpting a cat from a photo — GPT-6.3 Astra vs Opus 5.6 vs Neon 4",
+  "title_zh": "照片捏猫 · GPT-6.3 Astra 对比 Opus 5.6、Neon 4",
+  "description": "From a cat photo and the plain prompt \"make my favorite cat\", three models sculpted it in 3D: GPT-6.3 Astra took 61 minutes and $4.20, Opus 5.6 83 minutes and $13.60, Neon 4 44 minutes and $2.90.",
+  "description_zh": "给一张猫的照片，提示词只有一句「做出我最喜欢的猫」，三个模型各自雕出 3D 猫；GPT-6.3 Astra 用时 61 分钟、4.20 美元，Opus 5.6 用时 83 分钟、13.60 美元，Neon 4 用时 44 分钟、2.90 美元",
+  "author": "Lumesssss",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Lumesssss/status/2130421958408044773",
+  "likes": 439,
+  "preview": "assets/gifs/gpt-6.3/003.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 4,
+  "category": "video",
+  "title": "Dragon among misty mountains by GPT-6.3 Astra",
+  "title_zh": "云雾群山间的巨龙",
+  "description": "An animated scene of a scaled dragon coiled among moonlit, mist-covered peaks, made with GPT-6.3 Astra.",
+  "description_zh": "月光下云雾缭绕的群山间盘着一条鳞片分明的巨龙，用 GPT-6.3 Astra 做的动画场景",
+  "author": "Smlay_ero",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Smlay_ero/status/2130588809150840975",
+  "likes": 329,
+  "preview": "assets/gifs/gpt-6.3/004.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130562534877106176/vid/avc1/3840x2160/sySz5K3yZYCabl7J.mp4",
+    "duration_s": 12.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 5,
+  "category": "video",
+  "title": "Building Stonehenge the ancient way — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "按古法建造巨石阵 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "From a single photo, an animation of Stonehenge being built the way it was 4,500 years ago: GPT-6.3 Astra drags the stones in on sledges, raises them with ropes and timber frames and sets the lintels on top; Opus 5.6 ran the same prompt.",
+  "description_zh": "只给一张照片，按 4500 年前的方法把巨石阵建起来：GPT-6.3 Astra 用雪橇拖来石块，靠绳索和木架立起，再把横梁架上去；Opus 5.6 跑的是同一段提示词",
+  "author": "0chob",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0chob/status/2129988062264307994",
+  "likes": 317,
+  "preview": "assets/gifs/gpt-6.3/005.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129987847427866624/vid/avc1/1080x1350/NnmZYFZIvFzu9CTA.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 6,
+  "category": "video",
+  "title": "Autumn forest rally stage — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "秋日林道拉力赛 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same task, a 3D rally car racing through an autumn forest stage; GPT-6.3 Astra finished in 12 minutes and Opus 5.6 in 35 minutes, both on XHigh.",
+  "description_zh": "同一个任务，做一辆在秋日林道上飞驰的 3D 拉力赛车；GPT-6.3 Astra 用时 12 分钟，Opus 5.6 用时 35 分钟，均为 XHigh 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2129514686630539387",
+  "likes": 316,
+  "preview": "assets/gifs/gpt-6.3/006.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129513572526882817/vid/avc1/1440x1796/otwT3W8MSAAWkbl2.mp4",
+    "duration_s": 25.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 7,
+  "category": "video",
+  "title": "Helicopter from a reference — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "照参考图做直升机 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Both models built a 3D helicopter to match the same reference; GPT-6.3 Astra took 60 minutes and $4.20, Opus 5.6 took 66 minutes and $9.80.",
+  "description_zh": "同一张参考图、同一个任务，两个模型各做一架 3D 直升机；GPT-6.3 Astra 用时 60 分钟、4.20 美元，Opus 5.6 用时 66 分钟、9.80 美元",
+  "author": "andreysuperior",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/andreysuperior/status/2129701397130358853",
+  "likes": 293,
+  "preview": "assets/gifs/gpt-6.3/007.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129697672768438272/vid/avc1/1920x1080/EHfLQxZLuEv_iDem.mp4",
+    "duration_s": 30.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 8,
+  "category": "video",
+  "title": "Red supercar driving home on Christmas night — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "圣诞夜开回家的红色超跑 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same prompt for both models: a 20-second three.js animation of a red supercar driving home on Christmas night.",
+  "description_zh": "同一段提示词：用 three.js 做一段 20 秒动画，一辆红色超跑在圣诞夜开车回家",
+  "author": "0chob",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0chob/status/2130723847787712981",
+  "likes": 285,
+  "preview": "assets/gifs/gpt-6.3/008.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 9,
+  "category": "video",
+  "title": "Night street race — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "雨夜街道竞速 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same task, a supercar racing down rain-slick night streets; GPT-6.3 Astra (routed) took 26 minutes and Opus 5.6 (routed) 39 minutes, both on XHigh.",
+  "description_zh": "同一个任务，一辆超跑在湿漉漉的夜间街道上飞驰；GPT-6.3 Astra（路由）用时 26 分钟，Opus 5.6（路由）用时 39 分钟，均为 XHigh 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2130331962069917927",
+  "likes": 266,
+  "preview": "assets/gifs/gpt-6.3/009.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130329539121168385/vid/avc1/1440x1796/6aWuOYWpD1YffZqF.mp4",
+    "duration_s": 37.6
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 10,
+  "category": "video",
+  "title": "Pocket 35 camera landing page by GPT-6.3 Astra",
+  "title_zh": "Pocket 35 胶片相机产品页",
+  "description": "A polished product landing page for a fictional compact 35mm film camera called Pocket 35, built by GPT-6.3 Astra.",
+  "description_zh": "GPT-6.3 Astra 做的一个产品落地页，介绍一台虚构的便携 35mm 胶片相机 Pocket 35，排版和质感接近获奖网站水准",
+  "author": "JaydenDavisNC",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/JaydenDavisNC/status/2129442062491959653",
+  "likes": 256,
+  "preview": "assets/gifs/gpt-6.3/010.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129441985085775873/vid/avc1/1570x1080/KmLY5F1KkgGYvtbp.mp4",
+    "duration_s": 46.4
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 11,
+  "category": "video",
+  "title": "Animated short opening on a creature's eye by GPT-6.3 Astra",
+  "title_zh": "GPT-6.3 Astra 做的生物眼睛特写动画",
+  "description": "A short animation by GPT-6.3 Astra that opens on a detailed close-up of a glowing creature's eye.",
+  "description_zh": "GPT-6.3 Astra 做的一段短动画，开场是一只发光生物眼睛的细节特写",
+  "author": "Haleeeemahh",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Haleeeemahh/status/2129567307135689020",
+  "likes": 239,
+  "preview": "assets/gifs/gpt-6.3/011.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129565163502399488/vid/avc1/1280x532/JP1HlB6R75kuvkrj.mp4",
+    "duration_s": 60.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 12,
+  "category": "video",
+  "title": "Remaking a Douyin video of the moon over the Great Wall with GPT-6.3 Astra",
+  "title_zh": "丢一条抖音视频，GPT-6.3 Astra 复刻长城明月",
+  "description": "Handed only a Douyin clip of a full moon rising over the Great Wall, GPT-6.3 Astra downloaded it with the official Douyin CLI and remade it with a few creative changes, working through a five-step pipeline on its own.",
+  "description_zh": "只把刷到的一条抖音视频（长城上升起的满月）丢给它，GPT-6.3 Astra 用抖音官方 CLI 下载后自己跑完五步流程复刻出来，还加了点二创改动",
+  "author": "leaf_sanren",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/leaf_sanren/status/2129569045469077869",
+  "likes": 232,
+  "preview": "assets/gifs/gpt-6.3/012.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129561412754399232/vid/avc1/1280x1440/vwba8w1Pa-TkLVa-.mp4",
+    "duration_s": 24.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 13,
+  "category": "video",
+  "title": "Wandering Earth's Navigator space station — GPT-6.3 Astra vs Gemini 4 Neon",
+  "title_zh": "《流浪地球》领航员号空间站 · GPT-6.3 Astra 对比 Gemini 4 Neon",
+  "description": "Same prompt at each model's top reasoning tier, built in one pass as a single offline HTML file: GPT-6.3 Astra (max) took 42m57s for 636 KB and 618K faces, Gemini 4 Neon (XHigh) took 22m56s for 648 KB and 92K faces.",
+  "description_zh": "两家都开最高思考档、同一段提示词，一次跑完的单文件离线 HTML：GPT-6.3 Astra（max）用时 42 分 57 秒，636 KB、61.8 万面；Gemini 4 Neon（XHigh）用时 22 分 56 秒，648 KB、9.2 万面",
+  "author": "FiniYang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/FiniYang/status/2129492154401624361",
+  "likes": 230,
+  "preview": "assets/gifs/gpt-6.3/013.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129490707928719360/vid/avc1/1280x1568/7aN4kG1G_cBYJHAh.mp4",
+    "duration_s": 28.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 14,
+  "category": "video",
+  "title": "Jelly squid by GPT-6.3 Astra",
+  "title_zh": "果冻鱿鱼",
+  "description": "A wobbly jelly squid built by GPT-6.3 Astra (routed) in 13 minutes for $5.57.",
+  "description_zh": "GPT-6.3 Astra（路由）做的一只果冻质感鱿鱼，用时 13 分钟、花费 5.57 美元",
+  "author": "vib3coded",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/vib3coded/status/2129359644329910463",
+  "likes": 224,
+  "preview": "assets/gifs/gpt-6.3/014.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129358793242787840/vid/avc1/1920x1080/qErKIOfHHCMFdXEo.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 15,
+  "category": "video",
+  "title": "Seaplane landing on an alpine lake — GPT-6.3 Astra vs GPT-6.2 Astra",
+  "title_zh": "高山湖面降落的水上飞机 · GPT-6.3 Astra 对比 GPT-6.2 Astra",
+  "description": "Same task, a seaplane coming in to land on a mountain lake (\"Alpine Landing\"); the routed GPT-6.3 Astra took 13 minutes versus 34 minutes for GPT-6.2 Astra, both on Max.",
+  "description_zh": "同一个任务，一架水上飞机降落在高山湖面（Alpine Landing）；疑似路由到的 GPT-6.3 Astra 用时 13 分钟，GPT-6.2 Astra 用时 34 分钟，均为 Max 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2129235852333322526",
+  "likes": 209,
+  "preview": "assets/gifs/gpt-6.3/015.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129234435404902400/vid/avc1/1440x1796/zwUwWx7jNTo1mnx2.mp4",
+    "duration_s": 24.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 16,
+  "category": "video",
+  "title": "Walker robots on a mountain freight train — GPT-6.3 Astra vs GPT-6.2 Astra",
+  "title_zh": "雪山货运列车上的双足机甲 · GPT-6.3 Astra 对比 GPT-6.2 Astra",
+  "description": "Same prompt, bipedal walker robots riding a freight train through snowy pine mountains; GPT-6.3 Astra (routed) took 36 minutes and GPT-6.2 Astra 25 minutes, both on XHigh.",
+  "description_zh": "同一段提示词，双足机甲站在穿行雪山松林的货运列车上；GPT-6.3 Astra（路由）用时 36 分钟，GPT-6.2 Astra 用时 25 分钟，均为 XHigh 档",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2129293602824327325",
+  "likes": 207,
+  "preview": "assets/gifs/gpt-6.3/016.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129293313840680960/vid/avc1/1280x1600/dY_FGxVMcfEphjAh.mp4",
+    "duration_s": 18.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 17,
+  "category": "video",
+  "title": "Building the Eiffel Tower from one photo — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "一张照片建埃菲尔铁塔 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "From one photo, an animation of the Eiffel Tower going up: GPT-6.3 Astra digs the foundations, raises the four legs, closes the arches and lights 20,000 bulbs at night; Opus 5.6 ran the same prompt.",
+  "description_zh": "只给一张照片，把埃菲尔铁塔的建造过程做成动画：GPT-6.3 Astra 挖地基、立四条塔腿、合拢拱门，夜里亮起 2 万盏灯；Opus 5.6 跑的是同一段提示词",
+  "author": "0chob",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0chob/status/2129541858762064038",
+  "likes": 197,
+  "preview": "assets/gifs/gpt-6.3/017.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129541271534366721/vid/avc1/1080x1350/QKgDvkpKg1_NDEIX.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 18,
+  "category": "video",
+  "title": "Gingerbread mansion — GPT-6.3 Astra vs Fable 5.2",
+  "title_zh": "姜饼豪宅 · GPT-6.3 Astra 对比 Fable 5.2",
+  "description": "The same gingerbread mansion task given to GPT-6.3 Astra and Claude Fable 5.2, shown side by side.",
+  "description_zh": "同一个姜饼豪宅任务分别交给 GPT-6.3 Astra 和 Claude Fable 5.2，并排对比",
+  "author": "AIMind_Ai",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/AIMind_Ai/status/2130281675540119733",
+  "likes": 195,
+  "preview": "assets/gifs/gpt-6.3/018.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130281281145409536/vid/avc1/1080x1304/46tTFU0BWUoGi6UT.mp4",
+    "duration_s": 50.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 19,
+  "category": "video",
+  "title": "The Wandering Earth's Navigator space station in pure code",
+  "title_zh": "纯代码做的《流浪地球》领航员号空间站",
+  "description": "A 28-second cinematic of the Navigator International Space Station from The Wandering Earth: the frozen Earth glowing with planetary engines, Jupiter's atmosphere torn by the Roche limit, the 2.5 km station's two centrifugal rings counter-rotating, ending close on MOSS 550W; made with GPT-6.3 Astra.",
+  "description_zh": "用 GPT-6.3 Astra 做的 28 秒《流浪地球》领航员号空间站短片：冰封地球上亮着行星发动机，木星大气被洛希极限撕成光流，2.5 公里长空间站的两层离心环反向对转，镜头最后推到 MOSS 550W",
+  "author": "FiniYang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/FiniYang/status/2129454274044133750",
+  "likes": 183,
+  "preview": "assets/gifs/gpt-6.3/019.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129453604494860288/vid/avc1/1440x810/lqmenoYJ2dQKyaS2.mp4",
+    "duration_s": 28.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 20,
+  "category": "video",
+  "title": "Snow groomer winter sim — GPT-6.3 Astra + Tripo",
+  "title_zh": "压雪车冬季模拟 · GPT-6.3 Astra 搭配 Tripo",
+  "description": "A winter sim where you drive a snow groomer to groom a trail up to a Christmas tree, built by GPT-6.3 Astra with a Tripo-generated 3D model in 28 minutes for $18.43.",
+  "description_zh": "开着压雪车一路压出通往圣诞树的雪道的冬季模拟游戏，GPT-6.3 Astra 搭配 Tripo 生成的 3D 模型完成，用时 28 分钟、花费 18.43 美元",
+  "author": "vib3coded",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/vib3coded/status/2130080037332295856",
+  "likes": 182,
+  "preview": "assets/gifs/gpt-6.3/020.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130079519323074560/vid/avc1/2560x1440/TSBup25iSfal76wz.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 21,
+  "category": "video",
+  "title": "Christmas tree carved from ice — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "冰块雕圣诞树 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Matching the same reference, both models carved a Christmas tree from a block of ice; GPT-6.3 Astra took 14 minutes and $4.49, Opus 5.6 20 minutes and $7.12.",
+  "description_zh": "同一张参考图，两个模型从一整块冰雕出圣诞树；GPT-6.3 Astra 用时 14 分钟、4.49 美元，Opus 5.6 用时 20 分钟、7.12 美元",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2129530007483515107",
+  "likes": 174,
+  "preview": "assets/gifs/gpt-6.3/021.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129529832308420609/vid/avc1/1080x1504/HgNEgdi72SL41GON.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 22,
+  "category": "video",
+  "title": "Wandering Earth planetary engines and underground city — GPT-6.3 Astra vs GPT-6.2 Astra",
+  "title_zh": "《流浪地球》行星发动机与地下城剖面 · GPT-6.3 Astra 对比 GPT-6.2 Astra",
+  "description": "A cutaway of The Wandering Earth's planetary engines and underground city, with GPT-6.2 Astra (xhigh, late November) above and GPT-6.3 Astra (max) below; the 6.3 version reads as a kilometre-scale industrial megastructure where 6.2 looks like a diorama.",
+  "description_zh": "《流浪地球》行星发动机与地下城剖面，上面是 11 月底 GPT-6.2 Astra（xhigh）的版本，下面是 GPT-6.3 Astra（max）的新版；6.2 像精致的盒景，6.3 做出了万米级重工业巨构的尺度感",
+  "author": "FiniYang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/FiniYang/status/2129403453516423182",
+  "likes": 173,
+  "preview": "assets/gifs/gpt-6.3/022.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129299442041782273/vid/avc1/1280x1568/YJH6ktsq-QXqRoH3.mp4",
+    "duration_s": 24.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 23,
+  "category": "video",
+  "title": "Qin Shi Huang on a Pleasant Goat kiddie ride by GPT-6.3 Astra",
+  "title_zh": "秦始皇骑喜羊羊摇摇车",
+  "description": "A 3D scene of the First Emperor Qin Shi Huang sitting on a coin-operated Pleasant Goat kiddie ride in a palace hall; the poster notes much better face modeling than 6.2, detailed set dressing and convincingly worn plastic on the ride.",
+  "description_zh": "宫殿里秦始皇坐在喜羊羊投币摇摇车上的 3D 场景；作者说人脸建模比 6.2 好很多，场景细节足，摇摇车的塑料做旧也到位",
+  "author": "UFO2002616",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/UFO2002616/status/2129259649505677547",
+  "likes": 164,
+  "preview": "assets/gifs/gpt-6.3/023.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129258278580523008/vid/avc1/1920x1080/Pa4ep5ggso2mvKCp.mp4",
+    "duration_s": 30.7
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 24,
+  "category": "video",
+  "title": "Stormy ocean waves — GPT-6.3 Astra vs earlier model tests",
+  "title_zh": "风暴海浪 · GPT-6.3 Astra 与此前各模型对比",
+  "description": "Stormy North Atlantic waves seen from a small boat, made with GPT-6.3 Astra in gray testing, posted next to the author's earlier wave tests of GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.2 and Gemini Carbon.",
+  "description_zh": "从小船视角看北大西洋风暴海浪，GPT-6.3 Astra 灰测作品；同帖附上作者此前用 GPT-6.2 Astra、GPT-6.2 Sol、Fable 5.2、Gemini Carbon 跑的海浪测试作对比",
+  "author": "UFO2002616",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/UFO2002616/status/2129239790524723617",
+  "likes": 158,
+  "preview": "assets/gifs/gpt-6.3/024.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2123065757672325120/vid/avc1/1920x1080/0E2VdP-CBLZQnx3m.mp4",
+    "duration_s": 65.2
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2129237750255902720/vid/avc1/1674x980/N8Az8n_IyUkWkUp3.mp4",
+    "duration_s": 21.4
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 25,
+  "category": "video",
+  "title": "Snowy night rally — GPT-6.3 Astra vs GPT-6.2 Astra",
+  "title_zh": "雪夜拉力赛 · GPT-6.3 Astra 对比 GPT-6.2 Astra",
+  "description": "Same task, a rally car on a snowy forest road at night; GPT-6.3 Astra (routed) took 33 minutes and GPT-6.2 Astra 45 minutes, both on Max.",
+  "description_zh": "同一个任务，一辆拉力赛车夜里跑在雪地林道上；GPT-6.3 Astra（路由）用时 33 分钟，GPT-6.2 Astra 用时 45 分钟，均为 Max 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2129349900185858255",
+  "likes": 134,
+  "preview": "assets/gifs/gpt-6.3/025.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129349512040747008/vid/avc1/1440x1796/a6E3tw5fIazQ3jk8.mp4",
+    "duration_s": 25.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 26,
+  "category": "video",
+  "title": "Cursed sword — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "诅咒之剑 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same cursed-sword prompt, two approaches: Opus 5.6 (routed, High) wrote everything in code in 25 minutes (204K triangles, 0.9 MB), while GPT-6.3 Astra (routed, High) took 40 minutes and produced a 3.42M-triangle, 164 MB GLB.",
+  "description_zh": "同一段诅咒之剑提示词，两种做法：Opus 5.6（路由，High）25 分钟全部手写代码，20.4 万三角面、0.9 MB；GPT-6.3 Astra（路由，High）40 分钟产出 342 万三角面、164 MB 的 GLB 模型",
+  "author": "shmopixbzn",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/shmopixbzn/status/2130330895538147502",
+  "likes": 132,
+  "preview": "assets/gifs/gpt-6.3/026.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130330393567952896/vid/avc1/1600x1080/yYN9mBxNQzBh8tNW.mp4",
+    "duration_s": 19.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 27,
+  "category": "video",
+  "title": "Ice sculpture from a reference — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "照参考图雕冰雕 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same prompt and reference, both models carved an ice sculpture out of a block; GPT-6.3 Astra took 14 minutes and $4.87, Opus 5.6 20 minutes and $7.78.",
+  "description_zh": "同一段提示词、同一张参考图，两个模型从一整块冰里雕出冰雕；GPT-6.3 Astra 用时 14 分钟、4.87 美元，Opus 5.6 用时 20 分钟、7.78 美元",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2130098864833097917",
+  "likes": 131,
+  "preview": "assets/gifs/gpt-6.3/027.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130098663464529920/vid/avc1/1080x1416/6djNo9t9PlUFSYzv.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 28,
+  "category": "video",
+  "title": "Pokeable jelly pufferfish in pure code",
+  "title_zh": "一戳就鼓起来的果冻河豚",
+  "description": "A 594 KB single-file pufferfish with zero external textures running at 60 fps: it blinks its glossy eyes and, when poked, puffs up 2.5x into a crystal ball of 191 translucent jelly spikes with a frown; made with GPT-6.3 Astra.",
+  "description_zh": "GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧：平时眨着水润大眼睛，一戳就气鼓成 2.5 倍大的水晶刺球，191 根半透明果冻软刺全部炸起，还会皱眉生闷气",
+  "author": "FiniYang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/FiniYang/status/2129611977307643910",
+  "likes": 128,
+  "preview": "assets/gifs/gpt-6.3/028.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129611279174082560/vid/avc1/1440x810/HpFo5DileIVwbGkr.mp4",
+    "duration_s": 26.1
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 29,
+  "category": "video",
+  "title": "Rainy night tram street — GPT-6.3 Astra vs GPT-6.2 Astra",
+  "title_zh": "雨夜电车街景 · GPT-6.3 Astra 对比 GPT-6.2 Astra",
+  "description": "A rainy night street with an oncoming tram, lit shop signs and reflections on the wet road, GPT-6.2 Astra above and GPT-6.3 Astra below; the prompt is shared in the thread.",
+  "description_zh": "雨夜老街，电车驶来，街边招牌亮着，湿地面上有倒影；上面是 GPT-6.2 Astra，下面是 GPT-6.3 Astra，提示词在评论区",
+  "author": "j4kcdq",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/j4kcdq/status/2129243610629710301",
+  "likes": 126,
+  "preview": "assets/gifs/gpt-6.3/029.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129243475044622336/vid/avc1/1920x2160/wN7yPgzFuysZ2-FJ.mp4",
+    "duration_s": 15.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 30,
+  "category": "video",
+  "title": "Motocross race start — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "越野摩托起跑 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same task, four motocross riders at a starting gate on a forest dirt track; Opus 5.6 (routed) took 24 minutes and GPT-6.3 Astra (routed) 16 minutes, both on XHigh.",
+  "description_zh": "同一个任务，林间泥地赛道上四名越野摩托车手在起跑闸前；Opus 5.6（路由）用时 24 分钟，GPT-6.3 Astra（路由）用时 16 分钟，均为 XHigh 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2129698923627323574",
+  "likes": 125,
+  "preview": "assets/gifs/gpt-6.3/030.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129694314355646464/vid/avc1/1440x1796/lf06uYifDFp_jKmB.mp4",
+    "duration_s": 26.3
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 31,
+  "category": "video",
+  "title": "Cherry-blossom station diorama — GPT-6.3 Astra vs MiniMax M4",
+  "title_zh": "樱花车站微缩景观 · GPT-6.3 Astra 对比 MiniMax M4",
+  "description": "Same prompt, a floating miniature diorama of a cherry-blossom train station; GPT-6.3 Astra (routed) took 27 minutes and $8.92, MiniMax M4 took 49 minutes and $0.67.",
+  "description_zh": "同一段提示词，做一座樱花环绕的小火车站浮空微缩景观；GPT-6.3 Astra（路由）用时 27 分钟、8.92 美元，MiniMax M4 用时 49 分钟、0.67 美元",
+  "author": "vib3coded",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/vib3coded/status/2129255652820181200",
+  "likes": 123,
+  "preview": "assets/gifs/gpt-6.3/031.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129255525976014849/vid/avc1/1280x1600/k8ILGygFSHH0vg7V.mp4",
+    "duration_s": 18.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 32,
+  "category": "video",
+  "title": "Wobbly orange jelly slice — GPT-6.3 Astra vs Opus 5.5",
+  "title_zh": "会晃的橙子果冻 · GPT-6.3 Astra 对比 Opus 5.5",
+  "description": "Same prompt, an interactive orange-slice jelly judged on how realistic its wobble is; GPT-6.3 Astra (routed) took 19 minutes and $5.86, Opus 5.5 took 29 minutes and $7.56.",
+  "description_zh": "同一段提示词，做一块可交互的橙子瓣果冻，比谁的晃动更真实；GPT-6.3 Astra（路由）用时 19 分钟、5.86 美元，Opus 5.5 用时 29 分钟、7.56 美元",
+  "author": "vib3coded",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/vib3coded/status/2129646247262986729",
+  "likes": 97,
+  "preview": "assets/gifs/gpt-6.3/032.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129645627202002944/vid/avc1/1280x1620/heSlBrMoKDiiVvKh.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 33,
+  "category": "video",
+  "title": "Ice sculpture carving — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "冰块雕刻 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same prompt and reference, both models carved a figure out of a block of ice; GPT-6.3 Astra (routed) took 15 minutes and $4.69, Opus 5.6 (routed) 21 minutes and $7.58.",
+  "description_zh": "同一段提示词、同一张参考图，两个模型从一块冰里雕出人像；GPT-6.3 Astra（路由）用时 15 分钟、4.69 美元，Opus 5.6（路由）用时 21 分钟、7.58 美元",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2129884509847814263",
+  "likes": 93,
+  "preview": "assets/gifs/gpt-6.3/033.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129883469484335104/vid/avc1/1080x1416/KaIpQgsS_i-vnKOv.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 34,
+  "category": "video",
+  "title": "Four-style pelican crossing a broken road by GPT-6.3 Astra",
+  "title_zh": "四色鹈鹕过断路",
+  "description": "A next-stage take on the pelican-on-a-bicycle test where the road is broken and the bike return point is on the other side; GPT-6.3 Astra renders the pelican in four styles from ink wash to neon.",
+  "description_zh": "鹈鹕骑自行车测试的升级版：路断了，还车点在对面；GPT-6.3 Astra 把鹈鹕做成从水墨到霓虹的四种风格",
+  "author": "VeknQAQ",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/VeknQAQ/status/2130182468838039883",
+  "likes": 93,
+  "preview": "assets/gifs/gpt-6.3/034.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130182079476621312/vid/avc1/3840x2160/-MwvYw9y-GonQzza.mp4",
+    "duration_s": 49.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 35,
+  "category": "video",
+  "title": "Flooded Lujiazui, Shanghai by GPT-6.3 Astra",
+  "title_zh": "被淹没的上海陆家嘴",
+  "description": "A 3D scene of Shanghai's Lujiazui skyline and the Oriental Pearl Tower with the city flooding, made with GPT-6.3 Astra.",
+  "description_zh": "GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带被水淹没",
+  "author": "Densitylucky",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Densitylucky/status/2129243186568818924",
+  "likes": 89,
+  "preview": "assets/gifs/gpt-6.3/035.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129238660105248768/vid/avc1/1684x982/0UQAwHvcYUETaXKh.mp4",
+    "duration_s": 25.6
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 36,
+  "category": "video",
+  "title": "Pelican on a bicycle — GPT-6.3 Sol vs GPT-6.2 Sol and 6.2 Astra",
+  "title_zh": "鹈鹕骑自行车 · GPT-6.3 Sol 对比 GPT-6.2 Sol、6.2 Astra",
+  "description": "The pelican-on-a-bicycle test with GPT-6.2 Astra, GPT-6.2 Sol and GPT-6.3 Sol stacked; the poster found 6.3 Sol only a small step over 6.2 Sol and still behind 6.2 Astra.",
+  "description_zh": "鹈鹕骑自行车测试，GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.3 Sol 三版并排；作者认为 6.3 Sol 比 6.2 Sol 提升不大，还不如 6.2 Astra",
+  "author": "j4kcdq",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/j4kcdq/status/2129917339378565427",
+  "likes": 89,
+  "preview": "assets/gifs/gpt-6.3/036.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129914845613191168/vid/avc1/1200x1500/1RkNxDMF7gDfaPgp.mp4",
+    "duration_s": 16.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 37,
+  "category": "video",
+  "title": "Nissan Skyline R34 from a reference — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "照参考图做日产 R34 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same R34 reference, prompt and pipeline: GPT-6.3 Astra modeled the black engine block with chrome piping, while Opus 5.6 left the piping out.",
+  "description_zh": "同一张 R34 参考图、同一段提示词和流程：GPT-6.3 Astra 做出了黑色缸体和镀铬管路，Opus 5.6 漏掉了管路",
+  "author": "zuvexxx",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/zuvexxx/status/2130339384364876007",
+  "likes": 88,
+  "preview": "assets/gifs/gpt-6.3/037.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130339271508635648/vid/avc1/1080x1350/4hUj_oa4SZU0wmQf.mp4",
+    "duration_s": 24.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 38,
+  "category": "video",
+  "title": "Jelly island — GPT-6.3 Astra vs MiniMax M4",
+  "title_zh": "果冻岛 · GPT-6.3 Astra 对比 MiniMax M4",
+  "description": "The same jelly island challenge with both models on XHigh; MiniMax M4 took 45 minutes and $1.32, GPT-6.3 Astra (routed) 28 minutes and $8.57.",
+  "description_zh": "同一道果冻岛题目，两个模型都开 XHigh；MiniMax M4 用时 45 分钟、1.32 美元，GPT-6.3 Astra（路由）用时 28 分钟、8.57 美元",
+  "author": "vib3coded",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/vib3coded/status/2130625902057070867",
+  "likes": 85,
+  "preview": "assets/gifs/gpt-6.3/038.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130625676256464896/vid/avc1/1280x1592/wZirWN3bI7i2rr_o.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 39,
+  "category": "video",
+  "title": "Interstellar's Gargantua black hole and Cooper Station in pure code",
+  "title_zh": "纯代码做的《星际穿越》卡冈图雅黑洞与库珀空间站",
+  "description": "Gargantua and Cooper Station from Interstellar rendered as a short cinematic with an organ score, made with GPT-6.3 Astra in gray testing.",
+  "description_zh": "GPT-6.3 Astra 灰测做的《星际穿越》卡冈图雅黑洞加库珀空间站短片，配了管风琴",
+  "author": "FiniYang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/FiniYang/status/2129293127714324836",
+  "likes": 83,
+  "preview": "assets/gifs/gpt-6.3/039.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129292702558699521/vid/avc1/1920x1080/k3JgkUf4N1RK0Irx.mp4",
+    "duration_s": 38.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 40,
+  "category": "video",
+  "title": "Making a candy cane — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "手工拐杖糖 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "From the same reference, GPT-6.3 Astra animates the whole process: boiling the syrup, pouring it on a slab, pulling it on a hook three times, laying the red stripes, twisting it 7.5 turns and bending the end around a dowel; Opus 5.6 ran the same prompt.",
+  "description_zh": "同一张参考图，GPT-6.3 Astra 把整个工序做成动画：熬糖浆、倒在石板上、挂钩上拉三次、铺红色条纹、拧 7.5 圈、绕木棍弯出钩子；Opus 5.6 跑的是同一段提示词",
+  "author": "0xRhinoX",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xRhinoX/status/2129305583815729182",
+  "likes": 83,
+  "preview": "assets/gifs/gpt-6.3/040.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 41,
+  "category": "video",
+  "title": "Jelly hammerhead shark — GPT-6.3 Astra vs GPT-6.2 Astra",
+  "title_zh": "果冻双髻鲨 · GPT-6.3 Astra 对比 GPT-6.2 Astra",
+  "description": "One task, a hammerhead shark made of jelly; GPT-6.3 Astra (routed) took 22 minutes and $7.84, GPT-6.2 Astra 18 minutes and $7.54.",
+  "description_zh": "同一个任务，做一条果冻双髻鲨；GPT-6.3 Astra（路由）用时 22 分钟、7.84 美元，GPT-6.2 Astra 用时 18 分钟、7.54 美元",
+  "author": "vib3coded",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/vib3coded/status/2130349898570826036",
+  "likes": 81,
+  "preview": "assets/gifs/gpt-6.3/041.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130349722074255360/vid/avc1/1280x1664/ATmiWVm476FjZ47p.mp4",
+    "duration_s": 18.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 42,
+  "category": "video",
+  "title": "A real workspace rebuilt from two photos by GPT-6.3 Astra",
+  "title_zh": "两张照片还原真实工作间",
+  "description": "Given only two photos of the author's room, GPT-6.3 Astra rebuilt the desk setup as a 3D scene.",
+  "description_zh": "只给了两张房间照片，GPT-6.3 Astra 就把作者的工作间还原成 3D 场景",
+  "author": "positronx_",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/positronx_/status/2129726155628650923",
+  "likes": 80,
+  "preview": "assets/gifs/gpt-6.3/042.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129725841605378048/vid/avc1/1440x960/6iQ5Fw5gwVO9k3S5.mp4",
+    "duration_s": 15.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 43,
+  "category": "video",
+  "title": "Mountain drive — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "山路驾驶 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same route, same car and same prompt through the mountains; GPT-6.3 Astra (routed) cost $14.55 and took 34 minutes, Opus 5.6 (routed) $10.16 and 58 minutes, both on XHigh.",
+  "description_zh": "同一条山路、同一辆车、同一段提示词；GPT-6.3 Astra（路由）花费 14.55 美元、用时 34 分钟，Opus 5.6（路由）花费 10.16 美元、用时 58 分钟，均为 XHigh 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2130689591766405136",
+  "likes": 79,
+  "preview": "assets/gifs/gpt-6.3/043.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130686975866732544/vid/avc1/1440x1796/hjB8Pk10Ono-_O5p.mp4",
+    "duration_s": 58.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 44,
+  "category": "video",
+  "title": "Rocket launch from a ground station in a single HTML file",
+  "title_zh": "单 HTML 文件的火箭发射场景",
+  "description": "A 3D rocket launch from a ground station in a single three.js HTML file, run by GPT-6.3 Astra on a borrowed 20x Pro gray-test account from a one-line prompt.",
+  "description_zh": "托有 20x Pro 灰测资格的朋友用 GPT-6.3 Astra 跑的单文件 three.js 场景，地面站发射火箭升空，提示词只有一句话",
+  "author": "heRiverYY",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/heRiverYY/status/2129274605324124292",
+  "likes": 78,
+  "preview": "assets/gifs/gpt-6.3/044.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129267911453982720/vid/avc1/1920x1080/FyD5H-z9uexnotTi.mp4",
+    "duration_s": 60.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 45,
+  "category": "video",
+  "title": "Ship in a bottle — GPT-6.3 Astra vs GPT-6.2 Astra and Fable 5.2",
+  "title_zh": "瓶中帆船 · GPT-6.3 Astra 对比 GPT-6.2 Astra、Fable 5.2",
+  "description": "The same prompt the author earlier ran on GPT-6.2 Astra and Fable 5.2, a sailing ship and lighthouse island inside a glass bottle, rerun on GPT-6.3 Astra.",
+  "description_zh": "作者此前用 GPT-6.2 Astra 和 Fable 5.2 跑过的同一段提示词（玻璃瓶里的帆船和灯塔小岛），这次用 GPT-6.3 Astra 重跑对比",
+  "author": "mylesBaiM",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/mylesBaiM/status/2129233484325720386",
+  "likes": 74,
+  "preview": "assets/gifs/gpt-6.3/045.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129232547402186752/vid/avc1/1920x3240/z3ol_oSAGRDbCl3E.mp4",
+    "duration_s": 30.0
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2129232588242137089/vid/avc1/1920x2160/Nse2dKbKjdBDlcZf.mp4",
+    "duration_s": 30.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 46,
+  "category": "video",
+  "title": "Supercar through a lit tunnel — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "超跑穿越灯光隧道 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same task, a supercar driving through a lit tunnel; Opus 5.6 (routed) cost $17.33 and took 1h13m, GPT-6.3 Astra (routed) $14.33 and 26 minutes, both on XHigh.",
+  "description_zh": "同一个任务，一辆超跑穿过灯光隧道；Opus 5.6（路由）花费 17.33 美元、用时 1 小时 13 分，GPT-6.3 Astra（路由）花费 14.33 美元、用时 26 分钟，均为 XHigh 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2130421837179806111",
+  "likes": 74,
+  "preview": "assets/gifs/gpt-6.3/046.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130421691452968961/vid/avc1/1440x1796/lU2tgFbG8-x0Hu-z.mp4",
+    "duration_s": 31.3
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 47,
+  "category": "video",
+  "title": "Satellite torn into a planetary ring — GPT-6.3 Astra vs GPT-6.2 Astra, MiniMax M4 and Neon",
+  "title_zh": "卫星被撕碎成星环 · GPT-6.3 Astra 对比 GPT-6.2 Astra、MiniMax M4、Neon",
+  "description": "A demanding prompt to simulate in pure code a satellite being torn apart by a planet's gravity and its debris forming a ring, with music and sound effects also generated in code; run on MiniMax M4, GPT-6.2 Astra, GPT-6.3 Astra and Google's Neon.",
+  "description_zh": "一道高难提示词：纯代码模拟卫星被行星引力撕碎、碎片逐渐形成星环的全过程，配乐和音效也要代码生成；分别用 MiniMax M4、GPT-6.2 Astra、GPT-6.3 Astra 和谷歌 Neon 跑了一遍",
+  "author": "VeknQAQ",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/VeknQAQ/status/2129398917817381027",
+  "likes": 68,
+  "preview": "assets/gifs/gpt-6.3/047.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129398410088488960/vid/avc1/1920x1200/yXBOIBd2kltQJhG6.mp4",
+    "duration_s": 45.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 48,
+  "category": "video",
+  "title": "20-second sci-fi short with a code-generated score",
+  "title_zh": "代码写画面和配乐的 20 秒科幻短片",
+  "description": "A 20-second sci-fi short of a lone figure watching the stars from a cliff edge, with visuals and music all written in code by GPT-6.3 Astra.",
+  "description_zh": "GPT-6.3 Astra 做的 20 秒科幻短片，一个人站在悬崖边看星空，画面和配乐全部由代码生成",
+  "author": "VeknQAQ",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/VeknQAQ/status/2129575644241772815",
+  "likes": 67,
+  "preview": "assets/gifs/gpt-6.3/048.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129574468599283713/vid/avc1/1920x1080/FCmML-6fhmP--Yjd.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 49,
+  "category": "video",
+  "title": "World in a bottle by GPT-6.3 Astra",
+  "title_zh": "瓶中世界",
+  "description": "A ship-in-a-bottle world with a sailing ship and a lighthouse island, generated by GPT-6.3 Astra from a short prompt.",
+  "description_zh": "GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船和灯塔小岛",
+  "author": "Maxq5xs",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Maxq5xs/status/2129846283603186062",
+  "likes": 64,
+  "preview": "assets/gifs/gpt-6.3/049.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129843276383764480/vid/avc1/1920x948/rF3NTfjYdGKMgV6J.mp4",
+    "duration_s": 35.9
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 50,
+  "category": "video",
+  "title": "Gingerbread-style house on a wooden board — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "木板上搭小屋 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same prompt and reference, both models built a small gingerbread-style house on a round wooden board; GPT-6.3 Astra took 18 minutes and $6.85, Opus 5.6 25 minutes and $9.87.",
+  "description_zh": "同一段提示词、同一张参考图，两个模型在圆木板上搭出一座姜饼风小屋；GPT-6.3 Astra 用时 18 分钟、6.85 美元，Opus 5.6 用时 25 分钟、9.87 美元",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2130612518846681345",
+  "likes": 64,
+  "preview": "assets/gifs/gpt-6.3/050.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130612099453685760/vid/avc1/1080x1408/MyC1319Bq4zLyfKZ.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 51,
+  "category": "video",
+  "title": "Pelican on a motorcycle at the pyramids — GPT-6.3 Sol vs GPT-6.2 Astra",
+  "title_zh": "金字塔前骑摩托的鹈鹕 · GPT-6.3 Sol 对比 GPT-6.2 Astra",
+  "description": "Same prompt, a goggled pelican riding a motorcycle past the pyramids; the poster rates GPT-6.3 Sol above GPT-6.2 Astra.",
+  "description_zh": "同一段提示词，戴飞行镜的鹈鹕骑摩托车经过金字塔；作者认为 GPT-6.3 Sol 比 GPT-6.2 Astra 更好",
+  "author": "BilalGreyrat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/BilalGreyrat/status/2130510806353580445",
+  "likes": 63,
+  "preview": "assets/gifs/gpt-6.3/051.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130300149633003521/vid/avc1/1920x2160/C75xG6y9J-LprcVk.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 52,
+  "category": "video",
+  "title": "Orbital space station — GPT-6.3 Astra vs Fable 5.2",
+  "title_zh": "轨道空间站 · GPT-6.3 Astra 对比 Fable 5.2",
+  "description": "Same task, an orbital space station above Earth, GPT-6.3 Astra on top and Fable 5.2 below; the poster reports GPT finished about four to five times faster.",
+  "description_zh": "同一个任务，做一座地球轨道上的空间站，上面是 GPT-6.3 Astra，下面是 Fable 5.2；作者称 GPT 的速度约为 Fable 5.2 的四五倍",
+  "author": "j4kcdq",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/j4kcdq/status/2129459543914791073",
+  "likes": 59,
+  "preview": "assets/gifs/gpt-6.3/052.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129258939892322304/vid/avc1/1686x1956/t_m6I8A2UX4sOhjK.mp4",
+    "duration_s": 20.2
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 53,
+  "category": "video",
+  "title": "Racing game with and without Tripo — GPT-6.3 Astra",
+  "title_zh": "赛车游戏用不用 Tripo · GPT-6.3 Astra",
+  "description": "Same model and task, a formula-style car racing on a countryside circuit: GPT-6.3 Astra (routed) alone took 18 minutes, and with a Tripo-generated 3D car 24 minutes, both on XHigh.",
+  "description_zh": "同一个模型、同一个任务，做一辆在乡间赛道上跑的方程式赛车：GPT-6.3 Astra（路由）单独完成用时 18 分钟，加上 Tripo 生成的 3D 赛车模型用时 24 分钟，均为 XHigh 档",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2130054677752385612",
+  "likes": 59,
+  "preview": "assets/gifs/gpt-6.3/053.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130054112532131840/vid/avc1/1440x1796/sdbQ4PPjKOPhp8vm.mp4",
+    "duration_s": 29.3
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 54,
+  "category": "video",
+  "title": "Frying a glazed donut — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "炸一个糖霜甜甜圈 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same prompt and reference: GPT-6.3 Astra rolls the dough, fries it in 180° oil, dips it in glaze and places 23 sprinkles with tweezers; Opus 5.6's version is shown below.",
+  "description_zh": "同一段提示词、同一张参考图：GPT-6.3 Astra 擀面、下 180 度油锅炸、裹糖霜，再用镊子摆上 23 粒彩糖；下方是 Opus 5.6 的版本",
+  "author": "0chob",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0chob/status/2129323669235101932",
+  "likes": 57,
+  "preview": "assets/gifs/gpt-6.3/054.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129322854239916032/vid/avc1/1080x1350/W_LfOGrmvuI9WwmJ.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 55,
+  "category": "video",
+  "title": "Painted figurine from an image — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "照图做手办 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "From the same image, GPT-6.3 Astra sculpts, molds and airbrushes a girl figurine that winks at the end; Opus 5.6 ran the same prompt.",
+  "description_zh": "同一张图，GPT-6.3 Astra 走完雕塑、开模、喷笔上色的流程，最后手办还会眨眼；Opus 5.6 跑的是同一段提示词",
+  "author": "0xOrionVega",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xOrionVega/status/2129521973642580065",
+  "likes": 56,
+  "preview": "assets/gifs/gpt-6.3/055.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129521851034370048/vid/avc1/1080x1350/mS0lWtP7mS9Mk7km.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 56,
+  "category": "video",
+  "title": "Gingerbread house construction site — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "姜饼屋施工现场 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "GPT-6.3 Astra built a gingerbread house with eight gingerbread workers in candy hard hats, a candy-cane crane lowering the walls and a peppermint mixer pouring icing like concrete; Opus 5.6 got the same prompt.",
+  "description_zh": "GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖糖吊车吊装墙板，薄荷糖搅拌车像浇混凝土一样浇糖霜；Opus 5.6 跑的是同一段提示词",
+  "author": "0xRhinoX",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xRhinoX/status/2129535772889956676",
+  "likes": 55,
+  "preview": "assets/gifs/gpt-6.3/056.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129534046963154944/vid/avc1/1080x1350/R0DfYQiTMBoHqaTZ.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 57,
+  "category": "video",
+  "title": "Hanging Gardens of Babylon — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "巴比伦空中花园 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "GPT-6.3 Astra built the Hanging Gardens with brick terraces, blue lions, waterfalls, palms and birds in flight; Opus 5.6 got the same prompt.",
+  "description_zh": "GPT-6.3 Astra 做出了完整的空中花园：砖砌台地、蓝色狮子浮雕、瀑布、棕榈树，还有飞鸟；Opus 5.6 跑的是同一段提示词",
+  "author": "0xRhinoX",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xRhinoX/status/2130243180549300578",
+  "likes": 54,
+  "preview": "assets/gifs/gpt-6.3/057.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130242995530207232/vid/avc1/1080x1350/clFEEkVLY8eoDhr8.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 58,
+  "category": "video",
+  "title": "Freeride ski game — GPT-6.3 Astra vs MiniMax M4",
+  "title_zh": "自由式滑雪游戏 · GPT-6.3 Astra 对比 MiniMax M4",
+  "description": "Same idea in Three.js, a freeride ski game with a five-rider cup, kickers, spins and flips; GPT-6.3 Astra (High) cost $23.73 and MiniMax M4 $4.41, and the poster preferred MiniMax's tricks and airtime.",
+  "description_zh": "同一个想法用 Three.js 实现：带 5 人杯赛、跳台、转体和空翻的自由式滑雪游戏；GPT-6.3 Astra（High）花费 23.73 美元，MiniMax M4 花费 4.41 美元，作者认为 MiniMax 的动作和腾空效果更好",
+  "author": "shmopixbzn",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/shmopixbzn/status/2129524252688748721",
+  "likes": 53,
+  "preview": "assets/gifs/gpt-6.3/058.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129524188079599618/vid/avc1/1080x1412/ZCagk8mdSgf60fCz.mp4",
+    "duration_s": 15.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 59,
+  "category": "video",
+  "title": "Rain cloud over a turntable by GPT-6.3 Sol",
+  "title_zh": "唱片机上空的雨云",
+  "description": "A Three.js scene of a storm cloud raining over a vinyl turntable, made in two rounds with GPT-6.3 Sol on Ultra.",
+  "description_zh": "GPT-6.3 Sol 开 Ultra 跑两轮做出的 Three.js 场景，一团雨云在黑胶唱片机上方下雨",
+  "author": "Rainandust",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Rainandust/status/2130160825222721773",
+  "likes": 52,
+  "preview": "assets/gifs/gpt-6.3/059.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130159650687623168/vid/avc1/1920x1080/n_NQfiXb-gvgD4M2.mp4",
+    "duration_s": 27.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 60,
+  "category": "video",
+  "title": "Gravel rally game — GPT-6.3 Astra + Tripo",
+  "title_zh": "砂石拉力赛游戏 · GPT-6.3 Astra 搭配 Tripo",
+  "description": "A gravel rally game built by GPT-6.3 Astra (XHigh) with a 3D car from Tripo, in 32 minutes for $17.45.",
+  "description_zh": "GPT-6.3 Astra（XHigh）做的砂石路拉力赛游戏，赛车模型来自 Tripo，用时 32 分钟、花费 17.45 美元",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2130261947807588796",
+  "likes": 52,
+  "preview": "assets/gifs/gpt-6.3/060.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130261287430995969/vid/avc1/2560x1440/rej9wXqDy8UoMAfs.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 61,
+  "category": "video",
+  "title": "Painting replay web page — GPT-6.3 Sol vs GPT-6.2 Sol",
+  "title_zh": "绘画回放网页 · GPT-6.3 Sol 对比 GPT-6.2 Sol",
+  "description": "Same prompt, a painting web page with a stroke-replay panel, built by GPT-6.3 Sol and GPT-6.2 Sol side by side to show the two are clearly different models.",
+  "description_zh": "同一段提示词做一个带绘画回放面板的网页，GPT-6.3 Sol 和 GPT-6.2 Sol 并排对比，用来说明两者确实是不同的模型",
+  "author": "gshota666",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/gshota666/status/2130097527693115640",
+  "likes": 52,
+  "preview": "assets/gifs/gpt-6.3/061.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130022013070905344/vid/avc1/2560x1168/KrEQW4CdTe8Oloox.mp4",
+    "duration_s": 32.5
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 62,
+  "category": "video",
+  "title": "Building the Eiffel Tower by GPT-6.3 Astra",
+  "title_zh": "埃菲尔铁塔建造过程",
+  "description": "A preview of an animated Eiffel Tower construction by GPT-6.3 Astra, detailed enough to make out the tiny workers and vehicles.",
+  "description_zh": "GPT-6.3 Astra 做的巴黎埃菲尔铁塔建造过程预览，小人和小车的细节都看得清",
+  "author": "qingzhoucloud",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/qingzhoucloud/status/2129488949894852788",
+  "likes": 51,
+  "preview": "assets/gifs/gpt-6.3/062.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129488865723596800/vid/avc1/1280x720/e6WCL0krBy6mAfZ7.mp4",
+    "duration_s": 14.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 63,
+  "category": "video",
+  "title": "Red-haired heroine — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "红发女英雄 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same red-haired heroine: GPT-6.3 Astra modeled a raised-eyebrow face, copper-red hair, a corset, over-knee socks and a cape that sways as she walks; Opus 5.6's version has no face.",
+  "description_zh": "同一个红发女英雄：GPT-6.3 Astra 做出了挑眉的脸、铜红色头发、束腰和过膝袜，披风随走动飘起；Opus 5.6 的版本没有做脸",
+  "author": "0xOrionVega",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xOrionVega/status/2130031460044165227",
+  "likes": 50,
+  "preview": "assets/gifs/gpt-6.3/063.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130031062210289665/vid/avc1/1080x1350/yfBfFfO7lslcffps.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 64,
+  "category": "video",
+  "title": "Red-hot ball vs nine Christmas objects — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "烧红铁球对九件圣诞物件 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same prompt in pure three.js with no assets, a red-hot ball melting through nine Christmas objects including an ice cube and Santa; GPT-6.3 Astra took 37 minutes and $7.21, Opus 5.6 (routed) 46 minutes.",
+  "description_zh": "同一段提示词，纯 three.js、不用任何素材，一颗烧红的铁球依次熔穿冰块、圣诞老人等九件圣诞物件；GPT-6.3 Astra 用时 37 分钟、7.21 美元，Opus 5.6（路由）用时 46 分钟",
+  "author": "noclipepe",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/noclipepe/status/2129573576575758528",
+  "likes": 48,
+  "preview": "assets/gifs/gpt-6.3/064.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129571210727993344/vid/avc1/1200x1200/PzaYYfve4waAYNWX.mp4",
+    "duration_s": 52.4
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 65,
+  "category": "video",
+  "title": "Snowy mountain peak from a reference — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "照参考图做雪山 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "The exact same job of matching a reference, a snow-covered mountain peak; GPT-6.3 Astra took 52 minutes and $3.70, Opus 5.6 71 minutes and $11.40.",
+  "description_zh": "同一个任务，照参考图做一座雪山主峰；GPT-6.3 Astra 用时 52 分钟、3.70 美元，Opus 5.6 用时 71 分钟、11.40 美元",
+  "author": "Lumesssss",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Lumesssss/status/2130060387878084683",
+  "likes": 46,
+  "preview": "assets/gifs/gpt-6.3/065.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130059994808700929/vid/avc1/1920x1080/oy0eJ5V0EoCKq1l_.mp4",
+    "duration_s": 30.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 66,
+  "category": "video",
+  "title": "Jelly pufferfish four ways — GPT-6.3 Astra vs Opus 5.5, MiniMax M4 and Neon",
+  "title_zh": "果冻河豚四方对比 · GPT-6.3 Astra 对比 Opus 5.5、MiniMax M4、Neon",
+  "description": "The same jelly pufferfish prompt run on GPT-6.3 Astra (max), Claude Opus 5.5 (high), MiniMax M4 (max) and Neon, shown in four panels.",
+  "description_zh": "同一段果冻河豚提示词，分别用 GPT-6.3 Astra（max）、Claude Opus 5.5（high）、MiniMax M4（max）和 Neon 跑，四宫格并排对比",
+  "author": "FiniYang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/FiniYang/status/2130657478895685831",
+  "likes": 46,
+  "preview": "assets/gifs/gpt-6.3/066.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130656173070368768/vid/avc1/1920x1080/7p_DcYn1AcKeonX8.mp4",
+    "duration_s": 14.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 67,
+  "category": "video",
+  "title": "Christmas tree, third version by GPT-6.3",
+  "title_zh": "圣诞树第三版",
+  "description": "The third iteration of the author's animated Christmas tree, made with GPT-6.3 in gray testing after an earlier GPT-6.2 Astra version.",
+  "description_zh": "作者的圣诞树系列第三版，用灰测中的 GPT-6.3 做，前一版是 GPT-6.2 Astra 直出",
+  "author": "MMaxFan",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/MMaxFan/status/2130269027218120917",
+  "likes": 45,
+  "preview": "assets/gifs/gpt-6.3/067.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130268933836169218/vid/avc1/2560x1440/eRBwHEDgVGj1BfRO.mp4",
+    "duration_s": 10.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 68,
+  "category": "video",
+  "title": "Winter rally game — GPT-6.3 Astra + Tripo",
+  "title_zh": "冬季拉力赛游戏 · GPT-6.3 Astra 搭配 Tripo",
+  "description": "A winter rally game built by GPT-6.3 Astra (XHigh) with a Tripo-generated 3D car, in 33 minutes for $18.86.",
+  "description_zh": "GPT-6.3 Astra（XHigh）搭配 Tripo 生成的赛车模型做的冬季拉力赛游戏，用时 33 分钟、花费 18.86 美元",
+  "author": "vib3coded",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/vib3coded/status/2130774108917150079",
+  "likes": 45,
+  "preview": "assets/gifs/gpt-6.3/068.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130773935562149888/vid/avc1/2560x1440/mfJjKGbE_T9yx4Cn.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 69,
+  "category": "video",
+  "title": "Carousel carved from a wooden block — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "木块车出旋转木马 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "From the same reference, both models turned, carved, painted and lit a carousel out of a wooden block; GPT-6.3 Astra's version has gold trim, rows of glowing bulbs and jewel details, Opus 5.6's flat red-and-white paint and fewer lights.",
+  "description_zh": "同一张参考图，两个模型把一块木头车削、雕刻、上色、装灯，做成旋转木马；GPT-6.3 Astra 的版本边缘描金、成排灯泡和宝石装饰，Opus 5.6 是平涂红白配色、灯更少",
+  "author": "0xRhinoX",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xRhinoX/status/2129908523702030669",
+  "likes": 44,
+  "preview": "assets/gifs/gpt-6.3/069.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129908432203386880/vid/avc1/1080x1350/DQe-3TH7u_ft4dN-.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 70,
+  "category": "video",
+  "title": "Rowboat in a storm — GPT-6.3 Sol vs GPT-6.2 Astra",
+  "title_zh": "风暴中的小船 · GPT-6.3 Sol 对比 GPT-6.2 Astra",
+  "description": "Same prompt, a rowboat facing heavy storm waves, GPT-6.3 Sol above and GPT-6.2 Astra below.",
+  "description_zh": "同一段提示词，一条小船迎着风暴巨浪，上面是 GPT-6.3 Sol，下面是 GPT-6.2 Astra",
+  "author": "gshota666",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/gshota666/status/2129672727057342901",
+  "likes": 43,
+  "preview": "assets/gifs/gpt-6.3/070.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129670876341882880/vid/avc1/1920x2160/G-mZsNbyEpFrHHs3.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 71,
+  "category": "video",
+  "title": "Giant robot awakening by GPT-6.3 Sol",
+  "title_zh": "巨型机器人苏醒",
+  "description": "A moss-covered giant robot waking and standing up in a forest ruin, made with GPT-6.3 Sol on xhigh: 23 minutes to generate plus 15 minutes to fix the stand-up motion, 7.59 MB file; the standing motion still has a glitch.",
+  "description_zh": "森林遗迹里长满青苔的巨型机器人苏醒站起，GPT-6.3 Sol 开 xhigh：生成 23 分钟，再花 15 分钟调站立过程，文件 7.59 MB，站起来的动作还有点 bug",
+  "author": "qingzhoucloud",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/qingzhoucloud/status/2129802469349978463",
+  "likes": 42,
+  "preview": "assets/gifs/gpt-6.3/071.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129800749051953152/vid/avc1/1536x864/G9KdDEj8FUsxZffc.mp4",
+    "duration_s": 27.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 72,
+  "category": "video",
+  "title": "Grab-and-pull gummy slice — GPT-6.3 Astra vs Opus 5.5",
+  "title_zh": "可拉扯的软糖 · GPT-6.3 Astra 对比 Opus 5.5",
+  "description": "Both models built an interactive jelly slice you can grab and pull, with sliders for firmness and damping and a \"give it a nudge\" button.",
+  "description_zh": "两个模型各做一块可以抓住拉扯的果冻软糖，带硬度和阻尼滑杆，还有一个「推它一下」按钮",
+  "author": "Zyphorrl",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Zyphorrl/status/2130017839373287764",
+  "likes": 42,
+  "preview": "assets/gifs/gpt-6.3/072.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130017792229277696/vid/avc1/718x910/52Dz2_j8habHaW5J.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 73,
+  "category": "video",
+  "title": "Spider knitting an eight-sleeve Christmas sweater — GPT-6.3 Astra vs Fable 5.2",
+  "title_zh": "蜘蛛织八袖圣诞毛衣 · GPT-6.3 Astra 对比 Fable 5.2",
+  "description": "A spider knitting itself a Christmas sweater with eight sleeves; Fable 5.2 took 57 minutes and $12.73, GPT-6.3 Astra (routed) 43 minutes, with Fable's leg motion better but Astra actually knitting the sweater row by row.",
+  "description_zh": "一只蜘蛛给自己织八只袖子的圣诞毛衣；Fable 5.2 用时 57 分钟、12.73 美元，GPT-6.3 Astra（路由）用时 43 分钟；Fable 的腿部动作更好，Astra 则是一行一行真正织出来",
+  "author": "noclipepe",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/noclipepe/status/2130623130024423434",
+  "likes": 42,
+  "preview": "assets/gifs/gpt-6.3/073.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130623090728087552/vid/avc1/1200x1200/f-C5ePTrdYnTMLny.mp4",
+    "duration_s": 32.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 74,
+  "category": "video",
+  "title": "Christmas train built stage by stage — GPT-6.3 Astra vs Fable 5.2",
+  "title_zh": "分阶段搭建圣诞火车 · GPT-6.3 Astra 对比 Fable 5.2",
+  "description": "Same prompt, a Christmas train built up stage by stage from rails to lights; Fable 5.2 took 1h34m and $4.85, GPT-6.3 Astra 52 minutes and $2.31, and the poster judged Fable's result better.",
+  "description_zh": "同一段提示词，从铺轨到装灯分阶段搭出一列圣诞火车；Fable 5.2 用时 1 小时 34 分、4.85 美元，GPT-6.3 Astra 用时 52 分钟、2.31 美元，作者认为 Fable 的效果更好",
+  "author": "NoirConseil",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/NoirConseil/status/2130389986650513766",
+  "likes": 41,
+  "preview": "assets/gifs/gpt-6.3/074.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130389494679445504/vid/avc1/1080x1920/IIICYdfvtQLX2kXr.mp4",
+    "duration_s": 42.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 75,
+  "category": "video",
+  "title": "Pelican on a bicycle — new GPT-6.3 Astra vs GPT-6.2 Astra",
+  "title_zh": "鹈鹕骑自行车 · 新版 GPT-6.3 Astra 对比 GPT-6.2 Astra",
+  "description": "Same prompt in Codex at the top reasoning tier: GPT-6.2 Astra took over 60 minutes and the new Astra about 30, with finer feathers, bike structure, lighting and scenery.",
+  "description_zh": "同一段提示词、Codex 最高推理档：GPT-6.2 Astra 超过 60 分钟，新版 Astra 约 30 分钟，鹈鹕羽毛、自行车结构、光影和场景细节都更精细",
+  "author": "piazzzzzz",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/piazzzzzz/status/2129225143725719981",
+  "likes": 40,
+  "preview": "assets/gifs/gpt-6.3/075.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4",
+    "duration_s": 12.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 76,
+  "category": "video",
+  "title": "Ancient Chinese town in spring by GPT-6.3 Astra",
+  "title_zh": "春日中国古镇",
+  "description": "An ancient Chinese town scene with upturned eaves, red pillars and grey tiles, layered morning mist, sunlight through cherry blossoms and crowds of people, made with GPT-6.3 Astra in gray testing.",
+  "description_zh": "GPT-6.3 Astra 灰测生成的中国古镇：飞檐斗拱、红柱青瓦，晨雾分层，阳光穿过樱花，街上人群往来",
+  "author": "NFT_Chen",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/NFT_Chen/status/2129661460620144816",
+  "likes": 40,
+  "preview": "assets/gifs/gpt-6.3/076.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129661416697434112/vid/avc1/1280x720/0ayW8BVhkasaHzV-.mp4",
+    "duration_s": 30.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 77,
+  "category": "video",
+  "title": "Lantern canoe on a stormy sea by GPT-6.3 Astra",
+  "title_zh": "风暴海上的提灯小舟",
+  "description": "A cinematic 3D scene with sound of a lone figure in a canoe holding a lantern on a stormy sea, from a single prompt shared in the thread.",
+  "description_zh": "GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一人划着小舟、提着灯，带音效，提示词在评论区",
+  "author": "mylesBaiM",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/mylesBaiM/status/2129841902631751797",
+  "likes": 40,
+  "preview": "assets/gifs/gpt-6.3/077.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129749728778723328/vid/avc1/3840x1620/KJ9eC7kd3JY0qUOU.mp4",
+    "duration_s": 27.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 78,
+  "category": "video",
+  "title": "Hatsune Miku animated music video in pure code",
+  "title_zh": "纯代码做的初音未来动画 MV",
+  "description": "An animated music video for the Hatsune Miku song 余响 (Echo), generated in pure code by GPT-6.3 Astra in gray testing; the head motion is still jittery.",
+  "description_zh": "GPT-6.3 Astra 灰测用纯代码生成的初音未来《余响》动画 MV，画面审美不错，但头部晃动还有点乱",
+  "author": "leo114119",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/leo114119/status/2129377477391003979",
+  "likes": 39,
+  "preview": "assets/gifs/gpt-6.3/078.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129377281739235328/vid/avc1/1920x1080/BKE8F4U2B0ttfSfa.mp4",
+    "duration_s": 27.2
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 79,
+  "category": "video",
+  "title": "Three-minute wordless animated short about a moth",
+  "title_zh": "没有台词的 3 分钟小飞蛾动画片",
+  "description": "A 3-minute animated short with no dialogue following a little moth, with visuals and music all written in code by GPT-6.3 Astra.",
+  "description_zh": "GPT-6.3 Astra 做的 3 分钟动画片，讲一只小飞蛾的故事，一句台词都没有，画面和配乐全部由代码写成",
+  "author": "VeknQAQ",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/VeknQAQ/status/2129584618701824156",
+  "likes": 39,
+  "preview": "assets/gifs/gpt-6.3/079.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129581863014719488/vid/avc1/2048x858/405Vhugf669ZUrbu.mp4",
+    "duration_s": 180.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 80,
+  "category": "video",
+  "title": "Shipwreck by GPT-6.3 Sol",
+  "title_zh": "海难",
+  "description": "A shipwreck scene of a rowboat in heavy seas, produced in one turn by GPT-6.3 Sol; the poster sees a clear gain over 6.2 Sol but still a gap to 6.3 Astra.",
+  "description_zh": "GPT-6.3 Sol 一轮对话直出的《海难》，小船在巨浪中颠簸；作者认为比 6.2 Sol 提升明显，但和 6.3 Astra 还有差距",
+  "author": "j4kcdq",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/j4kcdq/status/2129788395438424416",
+  "likes": 39,
+  "preview": "assets/gifs/gpt-6.3/080.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129787068947775488/vid/avc1/3840x2160/Vgzjq3icWtYRMCX-.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 81,
+  "category": "video",
+  "title": "Figure carved from a tree stump — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "树桩雕人偶 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same reference and task, carving a figure out of a tree stump; GPT-6.3 Astra (routed) took 14 minutes and $5.21, Opus 5.6 (routed) 20 minutes and $8.24, both on XHigh.",
+  "description_zh": "同一张参考图、同一个任务，从一截树桩雕出人偶；GPT-6.3 Astra（路由）用时 14 分钟、5.21 美元，Opus 5.6（路由）用时 20 分钟、8.24 美元，均为 XHigh 档",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2129630992201658439",
+  "likes": 37,
+  "preview": "assets/gifs/gpt-6.3/081.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129630941425369089/vid/avc1/1080x1504/LhpjlmUBFG_R1iyb.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 82,
+  "category": "video",
+  "title": "Christmas train with a tuned prompt by GPT-6.3 Astra",
+  "title_zh": "调过提示词的圣诞火车",
+  "description": "A rerun of the stage-by-stage Christmas train with a tuned prompt, ending on an aurora; GPT-6.3 Astra (routed) took 58 minutes.",
+  "description_zh": "换了调优后的提示词重跑分阶段搭建的圣诞火车，结尾出现极光；GPT-6.3 Astra（路由）用时 58 分钟",
+  "author": "NoirConseil",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/NoirConseil/status/2130654049204600903",
+  "likes": 37,
+  "preview": "assets/gifs/gpt-6.3/082.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130652879224446976/vid/avc1/1920x1080/ifvcXLFO7dhp9LN-.mp4",
+    "duration_s": 12.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 83,
+  "category": "video",
+  "title": "Off Rail mini-game by GPT-6.3 Astra",
+  "title_zh": "小游戏《越轨》",
+  "description": "A mini-game called 越轨 (Off Rail) with mechs racing along a rail line through alpine scenery, generated by GPT-6.3 Astra; the prompt is in the thread.",
+  "description_zh": "GPT-6.3 Astra 生成的小游戏《越轨》，机甲沿着山间轨道竞速，提示词在评论区",
+  "author": "Maxq5xs",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Maxq5xs/status/2129594724462022978",
+  "likes": 36,
+  "preview": "assets/gifs/gpt-6.3/083.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129594598171512832/vid/avc1/1920x948/80jTtu7ZAjmj4vSu.mp4",
+    "duration_s": 39.8
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 84,
+  "category": "video",
+  "title": "Pelican on a bicycle — GPT-6.3 Sol vs GPT-6.2 Sol",
+  "title_zh": "鹈鹕骑自行车 · GPT-6.3 Sol 对比 GPT-6.2 Sol",
+  "description": "The pelican-on-a-bicycle test on GPT-6.3 Sol and GPT-6.2 Sol; the 6.3 version changes the overall art style, with richer tree textures, environment detail and surface quality.",
+  "description_zh": "GPT-6.3 Sol 和 GPT-6.2 Sol 的鹈鹕骑自行车对比；6.3 整体画风变了，树木纹理、环境细节和画面质感都丰富了不少",
+  "author": "TqMiracle18260",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/TqMiracle18260/status/2129773200062161269",
+  "likes": 36,
+  "preview": "assets/gifs/gpt-6.3/084.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129772538838568960/vid/avc1/1080x1080/Y3-8hQorvfXDXZEU.mp4",
+    "duration_s": 10.0
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2129772571315097600/vid/avc1/1080x1080/ql_9mvCTZH9dHrZw.mp4",
+    "duration_s": 10.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 85,
+  "category": "video",
+  "title": "DeepSeek whale jelly figurine in pure code",
+  "title_zh": "DeepSeek 大肥鱼果冻手办",
+  "description": "A transparent jelly figurine of the DeepSeek whale wearing a \"Deep Space Stardust\" DeepSeek Harness skin, built by GPT-6.3 Astra from one prompt as a 674 KB single file with no external models or textures; its front and side silhouettes match the official logo at 99.44% (idea from @ChrisHKAI).",
+  "description_zh": "GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手办，还配了 DeepSeek Harness「深空星尘」皮肤；零外部模型和贴图，单文件 674 KB，正侧剪影与官方 Logo 重合度 99.44%（创意来自 @ChrisHKAI）",
+  "author": "FiniYang",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/FiniYang/status/2129777795957940443",
+  "likes": 35,
+  "preview": "assets/gifs/gpt-6.3/085.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129777065788395520/vid/avc1/1440x810/ugV_6KFbM-ViBmWi.mp4",
+    "duration_s": 26.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 86,
+  "category": "video",
+  "title": "Castle carved from ice — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "冰块雕城堡 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same reference and task, carving a castle from a single block of ice; GPT-6.3 Astra took 16 minutes and $5.22, Claude Opus 5.6 22 minutes and $8.06.",
+  "description_zh": "同一张参考图、同一个任务，从一整块冰里雕出城堡；GPT-6.3 Astra 用时 16 分钟、5.22 美元，Claude Opus 5.6 用时 22 分钟、8.06 美元",
+  "author": "N1njaCodex",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/N1njaCodex/status/2130385069491548496",
+  "likes": 35,
+  "preview": "assets/gifs/gpt-6.3/086.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130384919318736896/vid/avc1/1080x1416/UqERanB91MFk61kg.mp4",
+    "duration_s": 20.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 87,
+  "category": "video",
+  "title": "Pelican courier in a rainstorm by GPT-6.3 Sol",
+  "title_zh": "雨夜送外卖的鹈鹕骑手",
+  "description": "A pelican delivery rider on a rainy night, made with GPT-6.3 Sol in 10m42s using 4% of a Plus plan's 5-hour quota.",
+  "description_zh": "GPT-6.3 Sol 做的雨夜鹈鹕外卖骑手，全程 10 分 42 秒，只用掉 Plus 5 小时额度的 4%",
+  "author": "gshota666",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/gshota666/status/2129712503206637705",
+  "likes": 34,
+  "preview": "assets/gifs/gpt-6.3/087.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129685278961049600/vid/avc1/3158x1884/eeuqzgOE6RC5Gyjd.mp4",
+    "duration_s": 11.6
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 88,
+  "category": "video",
+  "title": "Shrine-maiden Miku figurine — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "巫女初音手办 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same shrine-maiden Hatsune Miku: GPT-6.3 Astra sculpts, molds and airbrushes the figure and paints each eyelash, ending with her bowing and winking; Opus 5.6 ran the same prompt.",
+  "description_zh": "同一个巫女初音：GPT-6.3 Astra 雕塑、开模、喷笔上色，一根根画睫毛，最后手办双手合十鞠躬、眨眼微笑；Opus 5.6 跑的是同一段提示词",
+  "author": "0xOrionVega",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xOrionVega/status/2129901818486407602",
+  "likes": 34,
+  "preview": "assets/gifs/gpt-6.3/088.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129900530793140225/vid/avc1/1080x1350/u1a-d61Xir6RG2Ql.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 89,
+  "category": "video",
+  "title": "Tropical island and clear sea by GPT-6.3 Astra",
+  "title_zh": "青山碧水的海岛",
+  "description": "A calm tropical island under a rainbow with clear turquoise water and the sound of waves, made with GPT-6.3 Astra.",
+  "description_zh": "GPT-6.3 Astra 做的海岛场景，青山、彩虹、清透见底的海水，配着海浪声",
+  "author": "DZDZDZP",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/DZDZDZP/status/2130543688522826188",
+  "likes": 34,
+  "preview": "assets/gifs/gpt-6.3/089.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130539847958011904/vid/avc1/3840x2160/LE_OTPpLWbw1YX8f.mp4",
+    "duration_s": 40.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 90,
+  "category": "video",
+  "title": "Pelican on a bicycle — GPT-6.3 Astra vs MiniMax M4",
+  "title_zh": "鹈鹕骑自行车 · GPT-6.3 Astra 对比 MiniMax M4",
+  "description": "The same pelican-on-a-bicycle prompt along a seaside road, run on GPT-6.3 Astra in gray testing and on MiniMax M4.",
+  "description_zh": "同一段鹈鹕骑自行车提示词（海边公路），分别用灰测中的 GPT-6.3 Astra 和 MiniMax M4 跑",
+  "author": "Maxq5xs",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Maxq5xs/status/2129581718898454555",
+  "likes": 33,
+  "preview": "assets/gifs/gpt-6.3/090.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129581617555628033/vid/avc1/1920x2160/uiYQroi0aWJD-Tpp.mp4",
+    "duration_s": 17.9
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 91,
+  "category": "video",
+  "title": "Tropical lagoon with underwater refraction by GPT-6.3 Astra",
+  "title_zh": "海岛浅湾的水下折射",
+  "description": "A tropical lagoon where the standout is the water: light refraction through the clear surface onto the reef below, made with GPT-6.3 Astra in gray testing.",
+  "description_zh": "GPT-6.3 Astra 灰测做的热带海湾，最出彩的是水，光线穿过清澈水面折射到下方礁石上，作者认为光照明显好过 6.2 Astra",
+  "author": "Dav338876",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/Dav338876/status/2129576239551967612",
+  "likes": 32,
+  "preview": "assets/gifs/gpt-6.3/091.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129534371833188352/vid/avc1/2560x1440/gMX8e9WRNep_ew-U.mp4",
+    "duration_s": 40.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 92,
+  "category": "video",
+  "title": "Sword in the stone — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "石中剑 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "Same sword-in-the-stone prompt: GPT-6.3 Astra cracks the rock open with gold light, cleans up the blade, lights up the dragons on the guard and draws the sword at sunrise; Opus 5.6 ran the same prompt.",
+  "description_zh": "同一段石中剑提示词：GPT-6.3 Astra 让金光劈开岩石、擦亮剑身、点亮护手上的龙纹，最后在日出时拔出剑；Opus 5.6 跑的是同一段提示词",
+  "author": "0xRhinoX",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xRhinoX/status/2130374207041093877",
+  "likes": 32,
+  "preview": "assets/gifs/gpt-6.3/092.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130373591417966592/vid/avc1/1080x1350/Ku367pMqPoPwPGJv.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ },
+ {
+  "id": 93,
+  "category": "video",
+  "title": "850 years of the Leaning Tower of Pisa in 20 seconds — GPT-6.3 Astra vs Opus 5.6",
+  "title_zh": "20 秒看比萨斜塔 850 年 · GPT-6.3 Astra 对比 Opus 5.6",
+  "description": "A 20-second history of the Leaning Tower of Pisa: in GPT-6.3 Astra's version the first floor goes up in 1173, the soft soil gives way on one side, work stops for a century, then masons return and build the upper floors bent to compensate; Opus 5.6 ran the same prompt.",
+  "description_zh": "用 20 秒演完比萨斜塔 850 年：GPT-6.3 Astra 的版本从 1173 年建起第一层开始，软土一侧下沉，工程停了一个世纪，工匠回来后把上层往反方向修正着盖；Opus 5.6 跑的是同一段提示词",
+  "author": "0xOrionVega",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/0xOrionVega/status/2130387708866408827",
+  "likes": 32,
+  "preview": "assets/gifs/gpt-6.3/093.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130386998070226944/vid/avc1/1080x1350/kxrQCLMhCyY4hljg.mp4",
+    "duration_s": 21.0
+   }
+  ],
+  "added": "2026-12-10",
+  "origin": "community",
+  "via": "grok-x-search"
+ }
+]

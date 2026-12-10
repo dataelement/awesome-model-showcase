@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
-export const CATEGORIES = ['game', '3d', 'web', 'animation', 'video']
+export const CATEGORIES = ['game', '3d', 'web', 'animation', 'image', 'video']
 
 export const STRINGS = {
   en: {
@@ -22,7 +22,7 @@ export const STRINGS = {
     unofficialNote: name => `⚠️ ${name} has not been officially released. Some users report being routed to it, and every entry here is the creator's own claim. We check that the links open, but cannot verify which model is behind them.`,
     comingSoon: names => `Collecting: ${names}`,
     video: '▶ video', source: 'source',
-    categories: { game: '🎮 Games', '3d': '🌍 3D Worlds & Scenes', web: '🧰 Web & Tools', animation: '🎬 Animation & Films (with source)', video: '📺 Video-only Demos' },
+    categories: { game: '🎮 Games', '3d': '🌍 3D Worlds & Scenes', web: '🧰 Web & Tools', animation: '🎬 Animation & Films (with source)', image: '🖼️ Images & Design', video: '📺 Video-only Demos' },
     contribute: 'Contribute',
     contributeBody: 'Found something missing? Open an [Issue](../../issues/new/choose) or a PR with the work link and the original post. The work must open directly and the creator must say which model they used. See [CONTRIBUTING.md](CONTRIBUTING.md).',
     disclaimer: 'Disclaimer',
@@ -48,7 +48,7 @@ export const STRINGS = {
     unofficialNote: name => `⚠️ ${name} 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。`,
     comingSoon: names => `收录中：${names}`,
     video: '▶ 视频', source: '源码',
-    categories: { game: '🎮 游戏', '3d': '🌍 3D 世界与场景', web: '🧰 网页与工具', animation: '🎬 动画与短片（附源码）', video: '📺 只有视频' },
+    categories: { game: '🎮 游戏', '3d': '🌍 3D 世界与场景', web: '🧰 网页与工具', animation: '🎬 动画与短片（附源码）', image: '🖼️ 图像与设计', video: '📺 只有视频' },
     contribute: '投稿',
     contributeBody: '发现漏掉的作品？开一个 [Issue](../../issues/new/choose) 或 PR，附上作品链接和原帖链接即可。要求：作品链接能直接打开，作者说明了用的是哪个模型。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。',
     disclaimer: '免责声明',

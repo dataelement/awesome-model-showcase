@@ -43,6 +43,18 @@
       "name_zh": "OpenAI · GPT",
       "models": [
         {
+          "id": "gpt-6.3",
+          "name": "GPT-6.3",
+          "released": "",
+          "status": "unofficial",
+          "keywords": [
+            "GPT-6.3",
+            "GPT 6.3",
+            "6.3 Astra",
+            "6.3 Sol"
+          ]
+        },
+        {
           "id": "gpt-6.2-astra",
           "name": "GPT-6.2 Astra",
           "released": "2026-11-17",
@@ -68,6 +80,16 @@
       "name": "Google · Gemini",
       "name_zh": "Google · Gemini",
       "models": [
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "released": "2026-12-08",
+          "status": "live",
+          "keywords": [
+            "Nano Banana 3",
+            "gemini-nano-banana-3"
+          ]
+        },
         {
           "id": "gemini-4-neon",
           "name": "Gemini 4 Neon",
