@@ -289,7 +289,7 @@
 
 > ⚠️ GPT-6.3 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
 
-**⭐ 专题仓库：[codesstar/awesome-gpt-6.3](https://github.com/codesstar/awesome-gpt-6.3)**
+**⭐ 专题仓库：[codesstar/made-with-gpt-6.3](https://github.com/codesstar/made-with-gpt-6.3)**
 
 <table>
 <tr>
@@ -346,7 +346,7 @@
 
 ### Nano Banana 3 · 60 个作品 · 2026-12-08 发布
 
-**⭐ 专题仓库：[codesstar/awesome-nano-banana-3](https://github.com/codesstar/awesome-nano-banana-3)**
+**⭐ 专题仓库：[codesstar/made-with-nano-banana-3](https://github.com/codesstar/made-with-nano-banana-3)**
 
 <table>
 <tr>

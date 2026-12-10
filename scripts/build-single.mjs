@@ -19,14 +19,14 @@ const works = (await loadWorks(vendor, model))
 
 const TEXT = {
   en: {
-    title: `Awesome ${model.name}`,
+    title: `Made with ${model.name}`,
     tagline: `Things built with ${model.name} that you can open or watch, each with a preview and creator credit.`,
     intro: n => `${n} works, sorted by likes within each section. Collected from X and checked by hand; updated as new ones show up.`,
     sections: 'Sections',
     more: `More models (Claude, GPT, Gemini and more) live in [${site.repo}](https://github.com/${site.repo}).`,
   },
   zh: {
-    title: `Awesome ${model.name}`,
+    title: `Made with ${model.name}`,
     tagline: `用 ${model.name} 做出来、能直接打开或观看的作品，每个都附预览和作者署名。`,
     intro: n => `共收录 ${n} 个作品，每个分类内按点赞排序。素材来自 X，逐条人工核实，有新作品就更新。`,
     sections: '分类',

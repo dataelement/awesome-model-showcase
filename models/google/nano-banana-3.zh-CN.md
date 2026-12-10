@@ -10,7 +10,7 @@
 
 [← 返回全部模型](../../README.zh-CN.md)
 
-**⭐ 专题仓库：[codesstar/awesome-nano-banana-3](https://github.com/codesstar/awesome-nano-banana-3)**
+**⭐ 专题仓库：[codesstar/made-with-nano-banana-3](https://github.com/codesstar/made-with-nano-banana-3)**
 
 [🧰 网页与工具](#web) 5 · [🖼️ 图像与设计](#image) 21 · [📺 只有视频](#video) 34
 
