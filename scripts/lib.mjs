@@ -33,6 +33,7 @@ export const STRINGS = {
     maintained: (name, url) => `Maintained by [${name}](${url}).`,
     feishu: 'Feishu doc (Chinese)',
     backHome: '← Back to all models',
+    dedicated: repo => `Dedicated list: [${repo}](https://github.com/${repo})`,
   },
   zh: {
     tagline: '用最新 AI 模型做出来、能直接打开的作品，按厂商和模型分类整理。',
@@ -59,6 +60,7 @@ export const STRINGS = {
     maintained: (name, url) => `由 [${name}](${url}) 团队维护。`,
     feishu: '飞书版',
     backHome: '← 返回全部模型',
+    dedicated: repo => `专题仓库：[${repo}](https://github.com/${repo})`,
   },
 }
 
@@ -106,3 +108,48 @@ export function beijingToday() {
 }
 
 export const modelPagePath = (vendor, model, lang) => `models/${vendor.id}/${model.id}${lang === 'zh' ? '.zh-CN' : ''}.md`
+
+// Cards and grids shared by the main README, model pages and the single-model repos.
+function extraLinks(work) {
+  return (work.extra_links || []).map(link => {
+    const i = link.lastIndexOf(' ')
+    return i > 0 ? { label: link.slice(0, i), url: link.slice(i + 1) } : { label: link, url: link }
+  })
+}
+
+// PREVIEW_SOURCE=upstream points previews at the upstream lists' public copies (used while our own GIFs are still uploading).
+function previewSrc(work, prefix) {
+  if (process.env.PREVIEW_SOURCE === 'upstream' && work.preview_upstream) return work.preview_upstream
+  return /^https?:/.test(work.preview) ? work.preview : prefix + work.preview
+}
+
+export function card(work, lang, prefix, showModel) {
+  const s = STRINGS[lang]
+  const url = workUrl(work)
+  const name = escapeHtml(title(work, lang))
+  const meta = [
+    showModel ? escapeHtml(work.model.name) + (work.model.status === 'unofficial' ? (lang === 'zh' ? `（⚠️ ${s.unofficial}）` : ` (⚠️ ${s.unofficial})`) : '') : '',
+    `<a href="https://x.com/${work.author}">@${work.author}</a>`,
+    work.likes != null ? `♥ ${formatLikes(work.likes)}` : '',
+    work.url ? `<a href="${work.post}">${s.video}</a>` : '',
+  ].filter(Boolean).join(' · ')
+  const links = extraLinks(work).map(l => `<a href="${l.url}">${escapeHtml(l.label)}</a>`).join(' · ')
+  return [
+    '<td width="33%" valign="top">',
+    work.preview ? `<a href="${url}"><img src="${previewSrc(work, prefix)}" width="100%" alt="${name}"></a><br>` : '',
+    `<b><a href="${url}">${name}</a></b><br>`,
+    `<sub>${meta}</sub><br>`,
+    `<sub>${escapeHtml(description(work, lang))}</sub>`,
+    links ? `<br><sub>${links}</sub>` : '',
+    '</td>',
+  ].filter(Boolean).join('\n')
+}
+
+export function grid(works, lang, prefix, showModel = false) {
+  if (!works.length) return ''
+  const rows = []
+  for (let i = 0; i < works.length; i += 3) {
+    rows.push(`<tr>\n${works.slice(i, i + 3).map(w => card(w, lang, prefix, showModel)).join('\n')}\n</tr>`)
+  }
+  return `<table>\n${rows.join('\n')}\n</table>`
+}

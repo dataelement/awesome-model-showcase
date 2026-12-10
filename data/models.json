@@ -52,7 +52,8 @@
             "GPT 6.3",
             "6.3 Astra",
             "6.3 Sol"
-          ]
+          ],
+          "repo": "codesstar/awesome-gpt-6.3"
         },
         {
           "id": "gpt-6.2-astra",
@@ -88,7 +89,8 @@
           "keywords": [
             "Nano Banana 3",
             "gemini-nano-banana-3"
-          ]
+          ],
+          "repo": "codesstar/awesome-nano-banana-3"
         },
         {
           "id": "gemini-4-neon",

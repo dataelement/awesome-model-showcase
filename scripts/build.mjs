@@ -3,8 +3,8 @@
 import { writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import {
-  ROOT, CATEGORIES, STRINGS, loadCatalog, loadWorks, byLikes, formatLikes, workUrl,
-  escapeHtml, title, description, beijingToday, modelPagePath,
+  ROOT, CATEGORIES, STRINGS, loadCatalog, loadWorks, byLikes,
+  beijingToday, modelPagePath, grid,
 } from './lib.mjs'
 
 const today = process.env.BUILD_DATE || beijingToday()
@@ -15,50 +15,6 @@ for (const vendor of catalog.vendors) {
 }
 const liveModels = catalog.vendors.flatMap(v => v.models).filter(m => m.works.length)
 const allWorks = liveModels.flatMap(m => m.works)
-
-function extraLinks(work) {
-  return (work.extra_links || []).map(link => {
-    const i = link.lastIndexOf(' ')
-    return i > 0 ? { label: link.slice(0, i), url: link.slice(i + 1) } : { label: link, url: link }
-  })
-}
-
-// PREVIEW_SOURCE=upstream points previews at the upstream lists' public copies (used while our own GIFs are still uploading).
-function previewSrc(work, prefix) {
-  if (process.env.PREVIEW_SOURCE === 'upstream' && work.preview_upstream) return work.preview_upstream
-  return /^https?:/.test(work.preview) ? work.preview : prefix + work.preview
-}
-
-function card(work, lang, prefix, showModel) {
-  const s = STRINGS[lang]
-  const url = workUrl(work)
-  const name = escapeHtml(title(work, lang))
-  const meta = [
-    showModel ? escapeHtml(work.model.name) + (work.model.status === 'unofficial' ? (lang === 'zh' ? `（⚠️ ${s.unofficial}）` : ` (⚠️ ${s.unofficial})`) : '') : '',
-    `<a href="https://x.com/${work.author}">@${work.author}</a>`,
-    work.likes != null ? `♥ ${formatLikes(work.likes)}` : '',
-    work.url ? `<a href="${work.post}">${s.video}</a>` : '',
-  ].filter(Boolean).join(' · ')
-  const links = extraLinks(work).map(l => `<a href="${l.url}">${escapeHtml(l.label)}</a>`).join(' · ')
-  return [
-    '<td width="33%" valign="top">',
-    work.preview ? `<a href="${url}"><img src="${previewSrc(work, prefix)}" width="100%" alt="${name}"></a><br>` : '',
-    `<b><a href="${url}">${name}</a></b><br>`,
-    `<sub>${meta}</sub><br>`,
-    `<sub>${escapeHtml(description(work, lang))}</sub>`,
-    links ? `<br><sub>${links}</sub>` : '',
-    '</td>',
-  ].filter(Boolean).join('\n')
-}
-
-function grid(works, lang, prefix, showModel = false) {
-  if (!works.length) return ''
-  const rows = []
-  for (let i = 0; i < works.length; i += 3) {
-    rows.push(`<tr>\n${works.slice(i, i + 3).map(w => card(w, lang, prefix, showModel)).join('\n')}\n</tr>`)
-  }
-  return `<table>\n${rows.join('\n')}\n</table>`
-}
 
 const readmeName = lang => (lang === 'zh' ? 'README.zh-CN.md' : 'README.md')
 const langSwitch = lang => lang === 'zh'
@@ -104,6 +60,7 @@ function readme(lang) {
     for (const model of vendor.models.filter(m => m.works.length)) {
       out.push(`<a id="${model.id.replace(/\./g, '')}"></a>`, '', `### ${s.modelHeading(model, model.works.length)}`, '')
       if (model.status === 'unofficial') out.push(`> ${s.unofficialNote(model.name)}`, '')
+      if (model.repo) out.push(`**⭐ ${s.dedicated(model.repo)}**`, '')
       out.push(grid([...model.works].sort(byLikes).slice(0, 6), lang, ''), '')
       out.push(`<p align="center"><b><a href="${modelPagePath(vendor, model, lang)}">${s.viewAll(model.works.length)}</a></b></p>`, '')
     }
@@ -126,6 +83,7 @@ function modelPage(vendor, model, lang) {
   out.push('<div align="center">', '', `<h1>${model.name}</h1>`, '', `<h3>${lang === 'zh' ? vendor.name_zh : vendor.name}</h3>`, '', `<p>${s.modelHeading(model, works.length)}</p>`, '', '</div>', '')
   out.push(`[${s.backHome}](../../${readmeName(lang)})`, '')
   if (model.status === 'unofficial') out.push(`> ${s.unofficialNote(model.name)}`, '')
+  if (model.repo) out.push(`**⭐ ${s.dedicated(model.repo)}**`, '')
   out.push(groups.map(([c, list]) => `[${s.categories[c]}](#${c}) ${list.length}`).join(' · '), '')
   for (const [c, list] of groups) out.push(`<a id="${c}"></a>`, '', `## ${s.categories[c]}`, '', grid(list, lang, '../../'), '')
   return out.join('\n')

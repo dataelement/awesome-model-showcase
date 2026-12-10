@@ -289,6 +289,8 @@ Works added in the last 3 days, sorted by likes.
 
 > ⚠️ GPT-6.3 has not been officially released. Some users report being routed to it, and every entry here is the creator's own claim. We check that the links open, but cannot verify which model is behind them.
 
+**⭐ Dedicated list: [codesstar/awesome-gpt-6.3](https://github.com/codesstar/awesome-gpt-6.3)**
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -343,6 +345,8 @@ Works added in the last 3 days, sorted by likes.
 <a id="nano-banana-3"></a>
 
 ### Nano Banana 3 · 60 works · released 2026-12-08
+
+**⭐ Dedicated list: [codesstar/awesome-nano-banana-3](https://github.com/codesstar/awesome-nano-banana-3)**
 
 <table>
 <tr>
