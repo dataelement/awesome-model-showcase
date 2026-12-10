@@ -12,6 +12,8 @@
 
 > ⚠️ Claude Opus 5.6 has not been officially released. Some users report being routed to it, and every entry here is the creator's own claim. We check that the links open, but cannot verify which model is behind them.
 
+**⭐ Dedicated list: [dataelement/awesome-opus-5.6](https://github.com/dataelement/awesome-opus-5.6)**
+
 [🌍 3D Worlds & Scenes](#3d) 5 · [🧰 Web & Tools](#web) 3 · [🎬 Animation & Films (with source)](#animation) 7 · [📺 Video-only Demos](#video) 7
 
 <a id="3d"></a>

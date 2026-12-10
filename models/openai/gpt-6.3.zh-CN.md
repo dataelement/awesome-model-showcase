@@ -12,7 +12,7 @@
 
 > ⚠️ GPT-6.3 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
 
-**⭐ 专题仓库：[codesstar/awesome-gpt-6.3](https://github.com/codesstar/awesome-gpt-6.3)**
+**⭐ 专题仓库：[dataelement/awesome-gpt-6.3](https://github.com/dataelement/awesome-gpt-6.3)**
 
 [📺 只有视频](#video) 93
 

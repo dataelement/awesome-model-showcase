@@ -12,6 +12,8 @@
 
 > ⚠️ Claude Opus 5.6 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
 
+**⭐ 专题仓库：[dataelement/awesome-opus-5.6](https://github.com/dataelement/awesome-opus-5.6)**
+
 [🌍 3D 世界与场景](#3d) 5 · [🧰 网页与工具](#web) 3 · [🎬 动画与短片（附源码）](#animation) 7 · [📺 只有视频](#video) 7
 
 <a id="3d"></a>
