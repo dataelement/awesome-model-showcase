@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![作品](https://img.shields.io/badge/%E4%BD%9C%E5%93%81-1419-6b4eff)
 ![模型](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-5-ff7a59)
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--10-2ea44f)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--12-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文**
@@ -23,7 +23,7 @@
 | **Anthropic · Claude** | [Claude Fable 5.2](#claude-fable-52) | 2026-11-09 | 439 |
 |  | [Claude Opus 5.5](#claude-opus-55) | 2026-09-22 | 805 |
 |  | [Claude Opus 5.6](#claude-opus-56) | ⚠️ 未官方发布 | 22 |
-| **OpenAI · GPT** | [GPT-6.3](#gpt-63) | ⚠️ 未官方发布 | 93 |
+| **OpenAI · GPT** | [GPT-6.3 Astra](#gpt-63) | 2026-12-11 | 93 |
 |  | GPT-6.2 Astra | 2026-11-17 | 收录中 |
 |  | GPT-6.2 Sol | 2026-11-17 | 收录中 |
 | **Google · Gemini** | [Nano Banana 3](#nano-banana-3) | 2026-12-08 | 60 |
@@ -113,7 +113,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="assets/gifs/gpt-6.3/001.gif" width="100%" alt="木桩雕玩具士兵 · GPT-6.3 Astra 对比 Opus 5.6"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2129369655806713966">木桩雕玩具士兵 · GPT-6.3 Astra 对比 Opus 5.6</a></b><br>
-<sub>GPT-6.3（⚠️ 未官方发布） · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 986</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 986</sub><br>
 <sub>同一张参考图、同一个任务，两个模型从一截木桩雕出玩具士兵；GPT-6.3 Astra 用时 15 分钟、花费 5.38 美元，Opus 5.6 用时 21 分钟、花费 7.98 美元</sub>
 </td>
 <td width="33%" valign="top">
@@ -287,11 +287,9 @@
 
 <a id="gpt-63"></a>
 
-### GPT-6.3 · 93 个作品 · 未官方发布
+### GPT-6.3 Astra · 93 个作品 · 2026-12-11 发布
 
-> ⚠️ GPT-6.3 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
-
-**⭐ 专题仓库：[dataelement/awesome-gpt-6.3](https://github.com/dataelement/awesome-gpt-6.3)**
+**⭐ 专题仓库：[dataelement/awesome-gpt-6.3-astra](https://github.com/dataelement/awesome-gpt-6.3-astra)**
 
 <table>
 <tr>

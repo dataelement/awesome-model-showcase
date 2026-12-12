@@ -1,18 +1,16 @@
 <div align="center">
 
-<h1>GPT-6.3</h1>
+<h1>GPT-6.3 Astra</h1>
 
 <h3>OpenAI · GPT</h3>
 
-<p>GPT-6.3 · 93 works · not officially released</p>
+<p>GPT-6.3 Astra · 93 works · released 2026-12-11</p>
 
 </div>
 
 [← Back to all models](../../README.md)
 
-> ⚠️ GPT-6.3 has not been officially released. Some users report being routed to it, and every entry here is the creator's own claim. We check that the links open, but cannot verify which model is behind them.
-
-**⭐ Dedicated list: [dataelement/awesome-gpt-6.3](https://github.com/dataelement/awesome-gpt-6.3)**
+**⭐ Dedicated list: [dataelement/awesome-gpt-6.3-astra](https://github.com/dataelement/awesome-gpt-6.3-astra)**
 
 [📺 Video-only Demos](#video) 93
 

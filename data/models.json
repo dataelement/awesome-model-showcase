@@ -45,16 +45,16 @@
       "models": [
         {
           "id": "gpt-6.3",
-          "name": "GPT-6.3",
-          "released": "",
-          "status": "unofficial",
+          "name": "GPT-6.3 Astra",
+          "released": "2026-12-11",
+          "status": "live",
           "keywords": [
             "GPT-6.3",
             "GPT 6.3",
             "6.3 Astra",
             "6.3 Sol"
           ],
-          "repo": "dataelement/awesome-gpt-6.3"
+          "repo": "dataelement/awesome-gpt-6.3-astra"
         },
         {
           "id": "gpt-6.2-astra",

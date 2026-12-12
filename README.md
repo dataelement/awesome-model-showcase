@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Works](https://img.shields.io/badge/Works-1419-6b4eff)
 ![Model](https://img.shields.io/badge/Model-5-ff7a59)
-![updated](https://img.shields.io/badge/updated-2026--12--10-2ea44f)
+![updated](https://img.shields.io/badge/updated-2026--12--12-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
@@ -23,7 +23,7 @@
 | **Anthropic · Claude** | [Claude Fable 5.2](#claude-fable-52) | 2026-11-09 | 439 |
 |  | [Claude Opus 5.5](#claude-opus-55) | 2026-09-22 | 805 |
 |  | [Claude Opus 5.6](#claude-opus-56) | ⚠️ Not officially released | 22 |
-| **OpenAI · GPT** | [GPT-6.3](#gpt-63) | ⚠️ Not officially released | 93 |
+| **OpenAI · GPT** | [GPT-6.3 Astra](#gpt-63) | 2026-12-11 | 93 |
 |  | GPT-6.2 Astra | 2026-11-17 | Collecting |
 |  | GPT-6.2 Sol | 2026-11-17 | Collecting |
 | **Google · Gemini** | [Nano Banana 3](#nano-banana-3) | 2026-12-08 | 60 |
@@ -113,7 +113,7 @@ Works added in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="assets/gifs/gpt-6.3/001.gif" width="100%" alt="Toy soldier carved from a log — GPT-6.3 Astra vs Opus 5.6"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2129369655806713966">Toy soldier carved from a log — GPT-6.3 Astra vs Opus 5.6</a></b><br>
-<sub>GPT-6.3 (⚠️ Not officially released) · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 986</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://x.com/N1njaCodex">@N1njaCodex</a> · ♥ 986</sub><br>
 <sub>Given the same reference and task, both models carved a toy soldier out of a wooden log; GPT-6.3 Astra took 15 minutes and $5.38, Opus 5.6 took 21 minutes and $7.98.</sub>
 </td>
 <td width="33%" valign="top">
@@ -287,11 +287,9 @@ Works added in the last 3 days, sorted by likes.
 
 <a id="gpt-63"></a>
 
-### GPT-6.3 · 93 works · not officially released
+### GPT-6.3 Astra · 93 works · released 2026-12-11
 
-> ⚠️ GPT-6.3 has not been officially released. Some users report being routed to it, and every entry here is the creator's own claim. We check that the links open, but cannot verify which model is behind them.
-
-**⭐ Dedicated list: [dataelement/awesome-gpt-6.3](https://github.com/dataelement/awesome-gpt-6.3)**
+**⭐ Dedicated list: [dataelement/awesome-gpt-6.3-astra](https://github.com/dataelement/awesome-gpt-6.3-astra)**
 
 <table>
 <tr>

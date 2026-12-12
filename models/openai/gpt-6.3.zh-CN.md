@@ -1,18 +1,16 @@
 <div align="center">
 
-<h1>GPT-6.3</h1>
+<h1>GPT-6.3 Astra</h1>
 
 <h3>OpenAI · GPT</h3>
 
-<p>GPT-6.3 · 93 个作品 · 未官方发布</p>
+<p>GPT-6.3 Astra · 93 个作品 · 2026-12-11 发布</p>
 
 </div>
 
 [← 返回全部模型](../../README.zh-CN.md)
 
-> ⚠️ GPT-6.3 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
-
-**⭐ 专题仓库：[dataelement/awesome-gpt-6.3](https://github.com/dataelement/awesome-gpt-6.3)**
+**⭐ 专题仓库：[dataelement/awesome-gpt-6.3-astra](https://github.com/dataelement/awesome-gpt-6.3-astra)**
 
 [📺 只有视频](#video) 93
 
